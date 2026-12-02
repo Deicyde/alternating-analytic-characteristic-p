@@ -99,8 +99,8 @@ Section~\ref{sec:verification} records the verification scope.}
 \begin{document}
 \begin{abstract}
 Regular functors on normed spaces induce functors on vector bundles, and natural transformations pass
-fiberwise to bundles. We study this principle for bounded alternating maps over nontrivially normed
-fields. Their inclusion into all multilinear maps reduces the analytic question to one problem:
+fiberwise to bundles. We study this principle for bounded alternating $k$\nobreakdash-linear maps over nontrivially normed
+fields $K$. Their inclusion into all multilinear maps reduces the analytic question to one problem:
 lifting homogeneous coefficients through a closed linear subspace with controlled norms.
 We give an exact descent criterion and two mechanisms for satisfying it, using retractions in the
 fibers or coordinates on the parameter space.
@@ -323,8 +323,8 @@ Apply $\mathcal F$ also to the local operator families of a tuple of bundle morp
 
 For a natural transformation $\eta\colon\mathcal F\Rightarrow\mathcal G$, its component on the induced bundles is locally the constant operator $\eta_{(E_1,\ldots,E_r)}$. Naturality says precisely that this operator intertwines the two transition systems:
 \[
- \eta_{\mathbf E}\,\mathcal F(\mathbf g_{ij}(x))
- =\mathcal G(\mathbf g_{ij}(x))\,\eta_{\mathbf E}.
+ \eta_{(E_1,\ldots,E_r)}\,\mathcal F(\mathbf g_{ij}(x))
+ =\mathcal G(\mathbf g_{ij}(x))\,\eta_{(E_1,\ldots,E_r)}.
 \]
 It consequently defines a $C^n$ bundle morphism. The same identity for arbitrary input morphisms proves naturality of $\eta_M$. Identities and compositions of transformations are preserved fiberwise. No extra regularity of $\eta$ is needed: its local expression is constant.
 
@@ -415,7 +415,7 @@ Only the diagonals must agree; the original mixed values of $b_n$ need not lie i
 \end{theorem}
 
 \begin{proof}
-Fix $h\in P$ and restrict the expansion to the scalar line $x_0+th$. Its coefficients satisfy a geometric bound. Such a convergent one-variable series has unique coefficients over any nontrivially normed field: if $N$ is the first nonzero coefficient of a series representing zero, division by $t^N$ bounds its norm by a geometric tail tending to zero as $t\to0$, $t\ne0$. This argument uses only convergence of the given series, not completeness of its target.
+Fix $h\in P$ and restrict the expansion to the scalar line $x_0+th$. Its coefficients satisfy a geometric bound. Such a convergent one-variable series has unique coefficients over any nontrivially normed field: if $N$ indexes the first nonzero coefficient of a series representing zero, division by $t^N$ bounds its norm by a geometric tail tending to zero as $t\to0$, $t\ne0$. This argument uses only convergence of the given series, not completeness of its target.
 
 Closedness also recovers each coefficient separately. Starting with $b_0=jf(x_0)$, suppose the earlier diagonals lie in $j(W)$. For sufficiently small nonzero $t$,
 \[
@@ -601,9 +601,9 @@ converges: outside finite sets of words some coordinate factor is arbitrarily sm
 
 For $\ell^1$, the same sorting argument in degree $d$ gives a lift of norm at most $d!\norm{B'}$ for every bounded $d$-linear $B'\colon\ell^1(J,K)^d\to Z$ whose diagonal lies in $W$. Each grouped coefficient has at most $d!$ terms, and the resulting series is absolutely summable, bounded by $d!\norm{B'}\prod_r\norm{x_r}_1$.
 
-To apply this bound to a nonlinear $\gamma$, factor its expansion locally as $Tg$, where $T\colon\ell^1(J,K)\to\widehat H$ is bounded linear. Explicitly, write $\gamma(x_0+x)=\sum_na_n(x,\ldots,x)$ and choose $s\in K$, $0<\abs s$ within its radius. Set $J=\coprod_{n\ge0}I^n$ and
+To apply this bound to a nonlinear $\gamma$, factor its expansion locally as $Tg$, where $T\colon\ell^1(J,K)\to\widehat H$ is bounded linear. Explicitly, write $\gamma(x_0+x)=\sum_n\gamma_n(x,\ldots,x)$ and choose $s\in K$ with $0<\abs s$ within its radius. Set $J=\coprod_{n\ge0}I^n$ and
 \[
- T(e_{n,i_1,\ldots,i_n})=s^na_n(e_{i_1},\ldots,e_{i_n}),
+ T(e_{n,i_1,\ldots,i_n})=s^n\gamma_n(e_{i_1},\ldots,e_{i_n}),
  \qquad
  g(x)_{n,i_1,\ldots,i_n}=s^{-n}x_{i_1}\cdots x_{i_n}.
 \]
@@ -613,7 +613,7 @@ $s^{-n}(x_1)_{i_1}\cdots(x_n)_{i_n}$ in its $n$th block and zero elsewhere, so i
 $\abs s^{-n}$. Its diagonal block has sum norm $(\norm{x}_1/\abs s)^n$, so $g$ has a convergent
 multilinear expansion for $\norm{x}_1<\abs s$, without requiring completeness of $K$, and $T(g(x))=\gamma(x_0+x)$ there.
 Extend the fixed outer multilinear map to $\widehat H$ using completeness of $Z$; its diagonal still
-lies in $W$ by closedness. The sorted lift of its composite with $T$ is a bounded polynomial into $W$.
+lies in $W$ by closedness. The sorted lift of its composite with $T$ is a continuous polynomial into $W$.
 Composing with $g$ proves analyticity at $x_0$, and the argument applies at each point.
 The construction uses one sorting bound in degree $d$,
 independent of the degrees in the expansion of $\gamma$.
@@ -789,7 +789,7 @@ Let $K$ be a nontrivially normed field of characteristic $p>0$, and let $k\ge p$
 is analytic at no point. The target $F$ admits no equivalent nonarchimedean norm.
 \item If $K$ is complete and not spherically complete, there are nonarchimedean Banach spaces $E,D$ for which $A^k_{E,D;K}$ is analytic at no point. They can be chosen as closed subspaces of
 \[
- \linf(\Lambda,K^{k+1})\quad\text{and}\quad\linf(\Lambda,K^k),
+ \linf(\Lambda;K^{k+1})\quad\text{and}\quad\linf(\Lambda;K^k),
 \]
 respectively, containing the corresponding $c_0$ spaces, with $\Lambda$ countable.
 \end{enumerate}
@@ -841,7 +841,7 @@ An invertible factorial gives a multilinear lift by normalized antisymmetrizatio
 For a nonzero finite-dimensional target $F$, choose a basis $v_i$ with bounded coordinate functionals
 $\lambda_i$, using completeness of $K$. Then
 \[
- A_F(u)(m)=\sum_i v_i A_K(u)(\lambda_i\circ m).
+ A_F(u)(m)=\sum_i v_i A_K(u)(\lambda_i\circ m),\qquad A_F=A^k_{E,D;F},\ A_K=A^k_{E,D;K}.
 \]
 Conversely, choosing $\lambda(v)=1$ compresses $A_F$ to $A_K$ by injection along $v$ and evaluation
 by $\lambda$. Thus the same criterion holds for every nonzero finite-dimensional target.
@@ -1034,7 +1034,7 @@ Write $\Omega^k_{\mathrm{amb}}(M)$ for the space of such forms. In degree zero t
 This is a bundle definition: $\omega$ is an analytic section of the multilinear bundle with alternating values. The multilinear bundle is always analytic, since its operator-valued transitions have bounded multilinear lifts. Concretely, under a coordinate change $\psi$ the representatives satisfy
 \[
  j\omega_\phi(y)=
- (j\omega_{\phi'}(\psi(y)))\circ(D\psi(y),\ldots,D\psi(y)).
+ (j\omega_{\phi'}(\psi(y)))\circ(D\psi(y),\ldots,D\psi(y)),\qquad\psi=\phi'\circ\phi^{-1}.
 \]
 The right-hand side is analytic by bounded multilinear composition. It therefore suffices to check the definition on any analytic atlas, and adjoining further analytic charts does not change the space of forms.
 
@@ -1102,7 +1102,7 @@ The retraction hypothesis holds for invertible $k!$, by normalized antisymmetriz
 \section{A proposed Mathlib interface}\label{sec:mathlib-interface}
 
 The preceding results suggest a single interface for constructing alternating bundles at every
-regularity. Gou\"ezel's proposed construction~\cite{G2} uses characteristic zero
+regularity. Gou\"ezel's construction~\cite{G2} uses characteristic zero
 to prove regularity of the induced transition operators. Its assembly through
 \texttt{VectorPrebundle.\allowbreak IsContMDiff} can instead use the family-preservation premise below.
 The general constructor and its finite-coordinate application are proved in~\cite{LeanP}. The proof class and its instance are a proposal: they are not Mathlib
@@ -1135,7 +1135,7 @@ bundles. For the bundle with source model $F_1$ and value model $F_2$, the requi
 $E=E'=F_1$ and $F=F'=F_2$.
 
 The following complete definition uses the joint action \texttt{alternatingMapAction} from our
-development. All parameters and typeclass hypotheses are explicit; the local names \texttt{Op}
+development. All parameters and typeclass hypotheses are written out; the local names \texttt{Op}
 and \texttt{Out} abbreviate $\mathcal O$ and $\mathcal T$. The definition typechecks against~\cite{LeanP}. Stating this predicate requires a charted base, but no completeness or
 manifold-regularity assumption.
 
@@ -1179,7 +1179,7 @@ class AlternatingFamilyRegularity
 \end{leancode}
 
 This is a proof class. It contains no choice of norm, retraction, coordinates, bundle topology, or
-multilinear lift. Such data may be used to prove its field, but the interface records only
+multilinear lift. Such data may be used to prove its field, but the interface records only~%
 \eqref{eq:mathlib-family-premise}. In particular, it does not require $B$ to be $C^n$ on its whole
 operator domain: that stronger condition would fail to capture the finite-base analytic theorem
 in its full generality.
@@ -1341,7 +1341,7 @@ of universal targets remains open; zero dual alone has not been shown sufficient
 Remark~\ref{rem:nonspherical-analytic-target} shows separately that spherical completeness of the
 given norm is not necessary: an equivalent spherically complete norm can suffice. Over a densely valued,
 spherically complete field, it is also open whether every nonarchimedean Banach target is universal.
-The general-target obstruction has no equivalent nonarchimedean norm and does not decide this question.
+The general-target obstruction has a target with no equivalent nonarchimedean norm and does not decide this question.
 
 \paragraph{\textit{Which bases permit descent?}}
 The finite-coordinate, $c_0$ and $\ell^1$ arguments impose different conditions on the final target.
@@ -1364,7 +1364,7 @@ universal analytic reflection.
 For a fixed model $P$, a bounded retraction onto alternating forms gives both an analytic cotangent
 atlas and equality of ambient and intrinsic analytic forms. It is not known whether compatibility with
 every analytic coordinate change on $P$ already forces that equality. A chosen analytic product
-structure is insufficient, by Proposition~\ref{prop:tangent-obstruction}. The question concerns the
+structure is insufficient, by Proposition~\ref{prop:tangent-obstruction}(2). The question concerns the
 natural atlas and its full class of coordinate changes.
 
 These questions concern fibers, bases and sections within the same descent problem. Restricting the
@@ -1384,7 +1384,7 @@ files, checks that the proof uses only the axioms \texttt{propext}, \texttt{Clas
 \texttt{Quot.sound}, and checks that the two statements agree when printed with all implicit arguments shown (\texttt{pp.all}). All 76 claims
 pass. The check uses Lean~\texttt{4.34.0-rc2} and the Mathlib fork \texttt{Deicyde/mathlib4} at
 \texttt{2b73d98}, which is upstream \texttt{0383a80e64} plus the commit of~\cite{PR}. The six
-statements of the earlier comparator challenge in the same repository pass the comparator
+statements of the comparator challenge in the same repository pass the comparator
 \url{https://github.com/leanprover/comparator} at revision \texttt{19e111e}.
 
 \begin{center}
@@ -1473,7 +1473,7 @@ $\delta:=\inf_{h\in H}\norm{v-h}>0$. Write $x=g(x)v+h$ with $h\in H$. If $g(x)\n
 \]
 Thus $\abs{g(x)}\le\delta^{-1}\norm x$ for every $x$, proving boundedness.
 
-Choose a basis of $U$. Its coordinate functionals are now bounded, so the coordinate map
+Choose a basis $(e_i)$ of $U$. Its coordinate functionals are now bounded, so the coordinate map
 $U\to\mathbb K^n$, with the max norm on $\mathbb K^n$, is bounded. The inverse map
 $(c_i)\mapsto\sum_ic_ie_i$ is bounded by $\sum_i\norm{e_i}$. Hence $U$ is bi-Lipschitz equivalent to the complete
 space $\mathbb K^n$, and is itself complete.
@@ -1483,10 +1483,10 @@ When the scalar field needs to be displayed, $A^{k,L}$ denotes the degree-$k$ pr
 
 \section{The multiplier theorem over a finite field}\label{app:FF}\label{sec:FF}
 
-This section proves the algebraic obstruction used in the Laurent-series construction: over a finite field in which
+This section proves the algebraic obstruction used in the Laurent series construction: over a finite field in which
 $k!=0$, coordinatewise multiplication admits no multilinear lift satisfying a polarized diagonal identity and a
 uniform bound on exterior support. We give a roadmap of the complete construction, introduce the exterior
-support estimates, and then distinguish the diagonal identities: over a finite field equality at all scalar
+support estimates, and then distinguish the diagonal identities: over a finite field, equality at all scalar
 points need not be a polynomial identity.
 
 \subsection*{Roadmap of the Banach counterexample}
@@ -1496,12 +1496,12 @@ degree-$k$ term of its power series has diagonal $A$. One-variable uniqueness id
 dividing by $k!$ (Proposition~\ref{prop:homogeneous-lift}).
 
 \emph{The finite-field obstruction.}
-Let $\kappa$ be finite and put $E_0=\kappa^\N$. Theorem~\ref{thm:FF} rules out a multilinear lift of coordinatewise
+Let $\kappa$ be a finite field and put $E_0=\kappa^\N$. Theorem~\ref{thm:FF} rules out a multilinear lift of coordinatewise
 multiplication satisfying the polarized diagonal identity~\eqref{eq:Pol1}, with values in $\Lambda^k_\kappa E_0$ when $k!=0$ and every value of the lift lies in an exterior power of a
 subspace of uniformly bounded dimension. Ramsey's theorem first makes the coefficients depend only on the order
 and equality pattern of their indices. Signed sums over clusters of four indices cancel the terms not tied to the
 output. A staircase of clusters converts the support bound into invariance under adjacent transpositions; the
-polarized diagonal identity then forces $k!\,\chi=1$ for a common cluster value $\chi$, a contradiction.
+polarized diagonal identity then forces $k!\,\chi_0=1$ for a common cluster value $\chi_0$, a contradiction.
 
 \emph{The Laurent series construction.}
 Over $K_1=\kappa((X))$, take $E_1=\linf(\N,K_1)$ and let $B$ be the completion of
@@ -1518,7 +1518,7 @@ is $\kappa$\nobreakdash-linear; no $K_1$\nobreakdash-linearity is asserted or ne
 \emph{Passage to the prescribed field.}
 Choose $t\in K$ with $0<\abs t<1$. The closure of $\F_p(t)$ in the completion $\Kh$ is a spherically complete
 Laurent series field $K_1\cong\F_p((X))$, with $\abs X=\abs t$. Ingleton's Hahn--Banach theorem~\cite{In} gives a
-contracting $K_1$\nobreakdash-linear projection $\Kh\to K_1$. It makes the completed projective tensor products
+contractive $K_1$\nobreakdash-linear projection $\Kh\to K_1$. It makes the completed projective tensor products
 \[
 E=E_1\widehat\otimes_{\pi,K_1}\Kh,\qquad
 F=B\widehat\otimes_{\pi,K_1}\Kh
@@ -1773,7 +1773,7 @@ $b_1,\dots,b_k\in A$ and $x\in V^k$, but $\Theta'(\bar a,\dots,\bar a;y)=y_1\wed
 The finite-field obstruction below requires only~\eqref{eq:Pol1}, which follows from either~\eqref{eq:Pw}
 or~\eqref{eq:Pol}. The distinction between the latter two remains important: over $\F_q$ they need not agree when
 $k>q$. The lift constructed in Appendix~\ref{sec:laurent} nevertheless satisfies the full identity~\eqref{eq:Pol} in every
-degree: the identity is polarized over an infinite Laurent-series field before constant coefficients are taken
+degree: the identity is polarized over an infinite Laurent series field before constant coefficients are taken
 (Lemma~\ref{lem:Psi}).
 
 \subsection{Statement and proof strategy}
@@ -1974,7 +1974,7 @@ M=\begin{pmatrix}
 \vdots&\ddots&\ddots&\vdots\\
 \chi(\tau')&\cdots&\chi(\tau')&\chi(\tau)
 \end{pmatrix}
-=\chi(\tau')\,\mathbf 1\mathbf 1^{\mathsf T}+\delta\,U,
+=\chi(\tau')\,\mathbf 1\mathbf 1^{\mathsf T}+\delta\,U.
 \]
 The rows vary only slot $\alpha$; each column fixes all the other slots, including the chosen value in slot $\beta$.
 Thus $M$ is a submatrix of the flattening of this one array $\Omega_\omega$ along slot $\alpha$. Lemma~\ref{lem:flat}
@@ -2051,7 +2051,7 @@ Lemma~\ref{lem:D} are trivial.
 \end{remark}
 
 \begin{remark}[when $k!$ is invertible]\label{rem:FFunit}
-The vanishing of $k!$ is essential. If instead $k!\ne0$ in $L$, the \emph{normalized alternatization}
+The vanishing of $k!$ is essential. If instead $k!\ne0$ in $L$, the \emph{normalized antisymmetrization}
 \[
 \Psi_{\mathrm{alt}}(u;x):=\frac1{k!}\sum_{\sigma\in S_k}(u_{\sigma(1)}x_1)\wedge\dots\wedge(u_{\sigma(k)}x_k)
 \]
@@ -2343,7 +2343,7 @@ subfield $\F_p((X))$.
 The proof of Theorem~\ref{thm:laurent} uses the hypothetical lift only on coordinatewise multiplication operators and
 only at the single form $W_B$. Moreover, Theorem~\ref{thm:FF}(1) needs only finitely supported test vectors with
 entries in $\{0,\pm1\}$. Both observations give a much smaller bad parameter space. Throughout this subsection
-$\kappa$, $k$, $r$, $K_1$, $E_1$, $B$ and $W_B$ are as in Theorem~\ref{thm:laurent}, $c_0(\N,K_1)\subseteq E_1$ carries the
+$\kappa$, $k$, $r$, $K_1$, $E_1$, $B$ and $W_B$ are as in Theorem~\ref{thm:laurent} and Lemma~\ref{lem:proj}, $c_0(\N,K_1)\subseteq E_1$ carries the
 supremum norm, and $D_a\in\cL(E_1,E_1)$ denotes multiplication by $a$.
 
 \begin{proposition}[multipliers on $c_0$]\label{lau:prop:c0-multipliers}
@@ -2365,7 +2365,7 @@ $V_{\mathrm{fin}}=\kappa^{(\N)}$ be the finitely supported sequences with entrie
 and $E_0$. Define $\Psi(a;x)=\eta\bigl(p(a_1,\dots,a_k)(x_1,\dots,x_k)\bigr)$ for $a,x\in V_{\mathrm{fin}}^k$. The proof of
 Lemma~\ref{lem:Psi} applies verbatim. The map $\Psi$ is $2k$\nobreakdash-linear over $\kappa$ and alternating in the last
 $k$ slots. Its inputs have supremum norm at most one, so~\eqref{eq:suppest} gives
-$\sdim\Psi(a;x)\le\lfloor kM_r\norm p\rfloor$. The polarization points $a_\lambda=\sum_i\lambda_ib_i$, with
+$\sdim(\Psi(a;x))\le\lfloor kM_r\norm p\rfloor$. The polarization points $a_\lambda=\sum_i\lambda_ib_i$, with
 $b_i\in V_{\mathrm{fin}}$, are finitely supported and hence lie in $c_0(\N,K_1)$, so the identity~\eqref{eq:Pol}, and in
 particular~\eqref{eq:Pol1}, follows from the diagonal identity as before. This contradicts Theorem~\ref{thm:FF}(1), since
 $k!=0$ in $\kappa$.
@@ -2373,7 +2373,7 @@ $k!=0$ in $\kappa$.
 For the second assertion, suppose that the map is analytic at $a_0$, with expansion $\sum_n p_n$ there. For
 $h\in c_0(\N,K_1)$ and $t\in K_1$, multilinearity gives, in $\Mult^k_{K_1}(E_1;B)$,
 \[
- W_B\circ(u_0+D_{a_0}+tD_h,\dots,u_0+D_{a_0}+tD_h)=\sum_{r=0}^kt^rC_r(h),\qquad C_k(h)=\sigma(h).
+ W_B\circ(u_0+D_{a_0}+tD_h,\dots,u_0+D_{a_0}+tD_h)=\sum_{j=0}^kt^jC_j(h),\qquad C_k(h)=\sigma(h).
 \]
 Comparing this with the given expansion on scalar lines, Lemma~\ref{lem:unique} shows, exactly as in
 Proposition~\ref{prop:homogeneous-lift}, that $p_k$ is a bounded lift of $\sigma$. This is impossible. The operator-valued
@@ -2390,7 +2390,7 @@ $a\mapsto W_B\circ(D_{1+a},\dots,D_{1+a})$, which is analytic at no point of $U$
 \end{corollary}
 
 \begin{proof}
-For $a\in U$ every coordinate satisfies $\abs{1+a_i}=1$, so $D_{1+a}$ is an isometry of $E_1$. Its inverse
+For $a\in U$ every coordinate satisfies $\abs{1+a(i)}=1$, so $D_{1+a}$ is an isometry of $E_1$. Its inverse
 $D_{(1+a)^{-1}}=\sum_{n\ge0}(-D_a)^n$ is a power series of radius one in $a$, since $D_a^n=D_{a^n}$ has norm at most
 $\norm a^n$. Hence both transitions are analytic. If $\omega_a\in\Alt^k(\mathcal V_a;B)$ has coordinates $m_0(a)$ and
 $m_1(a)$ in the two induced charts, then $m_0(a)=m_1(a)\circ(D_{1+a},\dots,D_{1+a})$. With $m_1\equiv W_B$, this is the
@@ -2398,7 +2398,7 @@ map of Proposition~\ref{lau:prop:c0-multipliers} with $u_0=\id$, which is analyt
 \end{proof}
 
 
-The obstruction concerns the atlas obtained from the two analytic frames. The underlying pointwise bundle is trivial and has an analytic product structure; the failure is compatibility of that structure with the natural construction from all analytic frames. The complete target $B$ admits no equivalent nonarchimedean norm by Proposition~\ref{prop:nonultra}, so this example does not contradict the $c_0$ parameter theorem with nonarchimedean targets.
+The obstruction concerns the atlas obtained from the two analytic frames. The underlying pointwise bundle is trivial and has an analytic product structure; what fails is compatibility of that structure with the natural construction from all analytic frames. The complete target $B$ admits no equivalent nonarchimedean norm by Proposition~\ref{prop:nonultra}, so this example does not contradict the $c_0$ parameter theorem with nonarchimedean targets.
 
 \begin{corollary}[finite dimension is sharp for nonarchimedean bases]\label{lau:cor:dichotomy}
 Let $K=\F_q((u))$, where $q$ is a power of $p$, with a $u$\nobreakdash-adic absolute value, and let $k\ge p$. Let $P$ be a $K$\nobreakdash-Banach space admitting an equivalent nonarchimedean norm. The alternating construction preserves analytic bundles and their operator-valued analytic morphisms over every analytic manifold modeled on $P$, with arbitrary normed fibers, if and only if $P$ is finite-dimensional.
@@ -3271,14 +3271,14 @@ chain-generator inclusion already proved. Coordinatewise multiplication defines 
 $\rho\mapsto\rho x^r$ from $\linf(\Lambda,K)$ to $E$. Consequently
 \[
  \begin{split}
- \Phi(t^1,\dots,t^k,c,r^1,\dots,r^k)
-   =P(u^1_{t^1},\dots,u^k_{t^k})(m_c)(r^1x^1,\dots,r^kx^k)
+ \Phi(t^1,\dots,t^k,c,\rho^1,\dots,\rho^k)
+   =P(u^1_{t^1},\dots,u^k_{t^k})(m_c)(\rho^1x^1,\dots,\rho^kx^k)
  \end{split}
 \]
 is a bounded $(2k+1)$\nobreakdash-linear scalar form on $\linf(\Lambda,K)$, with bound
 \[
  \norm P\prod_{s=1}^k\bigl(\norm{g^s}\norm{\xi_s}\bigr)
-       \prod_{s=1}^k\norm{t^s}\,\norm c\,\prod_{s=1}^k\norm{r^s}.
+       \prod_{s=1}^k\norm{t^s}\,\norm c\,\prod_{s=1}^k\norm{\rho^s}.
 \]
 The set $\Lambda$ is countably infinite, so Lemma~\ref{scalar:tail} gives
 $\Phi(e_i,\dots,e_i)\to0$ outside finite sets. For $i\in T$ we have
@@ -3586,7 +3586,7 @@ independently of the approximations. The bound persists in the limit, and densit
 $L$\nobreakdash-linearity in each slot. In the applications below the extended codomain is the complete
 space $L$ or $A$, while membership of values on the original inputs in the smaller spaces is retained.
 
-Put $L=\F_p((t))$, the completion of $K$, and consider the normed $L$\nobreakdash-algebra
+Consider the normed $L$\nobreakdash-algebra
 \[
 A=L[\epsilon]/(\epsilon^p),\qquad e_i=\epsilon^i\quad(0\le i<p),
 \]
@@ -3763,7 +3763,7 @@ E_k=E\oplus K^r,\qquad D_k=D\oplus K^r
 with maximum norms. Their completions have dimension $k$ over $L$. Determinants of tuples from $E_k$
 still span $\spn_K\{1,a_0,\ldots,a_{p-1}\}$, so extraction of the top-degree coefficient identifies
 \begin{equation}\label{dom:padded-coefficients}
-\Alt^k(E_k;G)=C\det_k
+\Alt^k(E_k;G)=C\det\nolimits_k
 \end{equation}
 isometrically. In particular, the coefficient takes values in $C$, a fact needed to retain the preceding
 obstruction after increasing the degree.
@@ -3771,7 +3771,7 @@ obstruction after increasing the degree.
 By Lemma~\ref{dom:rigid}, the extension of every bounded endomorphism of $E_k$ to its
 $L$\nobreakdash-completion $A\oplus L^r$ has block form
 \[
-\begin{pmatrix}sI_p&B\\0&T\end{pmatrix},\qquad s\in K,\quad T\in M_r(K).
+\begin{pmatrix}sI_p&\ast\\0&T\end{pmatrix},\qquad s\in K,\quad T\in M_r(K).
 \]
 The scalar $s$ and entries of $T$ are bounded linear functions of the endomorphism, as is seen by
 evaluation on the standard basis. Its determinant is $s^p\det T$, so its action on
@@ -4004,13 +4004,13 @@ Mem.\ Amer.\ Math.\ Soc.\ \textbf{192} (2008), no.~900; arXiv:math/0502168,\\
 arXiv:math/0303300 (2003); published as \emph{Differential calculus over general base fields and rings}, Expo.\ Math.\ \textbf{22} (2004), 213--282,\\
 {\small\url{https://arxiv.org/abs/math/0303300}}. We cite the numbering of the arXiv version.
 
-\bibitem{Bou} N.~Bourbaki, \emph{Vari\'et\'es diff\'erentielles et analytiques. Fascicule de r\'esultats}, Hermann, Paris,
+\bibitem{Bou} N.~Bourbaki, \emph{Vari\'et\'es diff\'erentielles et analytiques. Fascicule de r\'esultats}, Hermann,
 1967 (\S\S1--7) and 1971 (\S\S8--15); reprinted by Springer, 2007. We cite the reprint.
 
 \bibitem{G1} S.~Gou\"ezel, \emph{In characteristic $0$, precomposition by a linear map is analytic on the space of
 alternating maps}, pull request \#43338 to Mathlib, merged 30 September 2026,\\ {\small\url{https://github.com/leanprover-community/mathlib4/pull/43338}}.
 
-\bibitem{G2} S.~Gou\"ezel, \emph{The bundle of continuous alternating maps is $C^n$}, draft pull request \#43234 to Mathlib,\\
+\bibitem{G2} S.~Gou\"ezel, \emph{The bundle of continuous alternating maps is $C^n$}, pull request \#43234 to Mathlib, merged 17~October~2026,\\
 {\small\url{https://github.com/leanprover-community/mathlib4/pull/43234}}.
 
 \bibitem{In} A.~W.~Ingleton, \emph{The Hahn--Banach theorem for non-Archimedean-valued fields}, Proc.\ Cambridge Philos.\
@@ -4045,7 +4045,7 @@ to Mathlib,\\ {\small\url{https://github.com/leanprover-community/mathlib4/pull/
 {\small\url{https://topology.nipissingu.ca/tp/reprints/v24/tp24224.pdf}}.
 
 \bibitem{Sch} P.~Schneider, \emph{Nonarchimedean Functional Analysis}, Springer Monographs in Mathematics,
-Springer, Berlin, 2002, \href{https://doi.org/10.1007/978-3-662-04728-6}{doi:10.1007/978-3-662-04728-6}.
+Springer, 2002, \href{https://doi.org/10.1007/978-3-662-04728-6}{doi:10.1007/978-3-662-04728-6}.
 Online version of 25 October 2005,\\
 {\small\url{https://ivv5hpp.uni-muenster.de/u/pschnei/publ/lectnotes/nfa.pdf}}.
 
