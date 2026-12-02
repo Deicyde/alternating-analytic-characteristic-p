@@ -73,9 +73,9 @@ $L$\nobreakdash-multilinear map $\prod_iH_i\to Z$, with the same norm. Indeed, a
 vectors in $E_i$. A telescoping expansion and the multilinear bound make the resulting values Cauchy,
 independently of the approximations. The bound persists in the limit, and density of $K$ in $L$ gives
 $L$\nobreakdash-linearity in each slot. In the applications below the extended codomain is the complete
-space $L$ or $A$, while membership of values on the original inputs in the smaller spaces is retained.
+space $L$ or the algebra $A$ defined next, while membership of values on the original inputs in the smaller spaces is retained.
 
-Put $L=\F_p((t))$, the completion of $K$, and consider the normed $L$\nobreakdash-algebra
+Consider the normed $L$\nobreakdash-algebra
 \[
 A=L[\epsilon]/(\epsilon^p),\qquad e_i=\epsilon^i\quad(0\le i<p),
 \]
@@ -252,7 +252,7 @@ E_k=E\oplus K^r,\qquad D_k=D\oplus K^r
 with maximum norms. Their completions have dimension $k$ over $L$. Determinants of tuples from $E_k$
 still span $\spn_K\{1,a_0,\ldots,a_{p-1}\}$, so extraction of the top-degree coefficient identifies
 \begin{equation}\label{dom:padded-coefficients}
-\Alt^k(E_k;G)=C\det_k
+\Alt^k(E_k;G)=C\det\nolimits_k
 \end{equation}
 isometrically. In particular, the coefficient takes values in $C$, a fact needed to retain the preceding
 obstruction after increasing the degree.
@@ -260,7 +260,7 @@ obstruction after increasing the degree.
 By Lemma~\ref{dom:rigid}, the extension of every bounded endomorphism of $E_k$ to its
 $L$\nobreakdash-completion $A\oplus L^r$ has block form
 \[
-\begin{pmatrix}sI_p&B\\0&T\end{pmatrix},\qquad s\in K,\quad T\in M_r(K).
+\begin{pmatrix}sI_p&\ast\\0&T\end{pmatrix},\qquad s\in K,\quad T\in M_r(K).
 \]
 The scalar $s$ and entries of $T$ are bounded linear functions of the endomorphism, as is seen by
 evaluation on the standard basis. Its determinant is $s^p\det T$, so its action on

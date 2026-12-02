@@ -40,7 +40,7 @@ $\abs{\lambda_i}=\abs\lambda$. Hence $\abs{\Kh^\times}=\abs{K^\times}$ and $\mat
 \emph{Step 4 (item (3): distances).} Let $P_1$ be a subspace of $P_0$ and $x\in P_0\setminus P_1$. By
 Lemma~\ref{lem:findim}, $P_1$ is complete, hence closed, so $\operatorname{dist}(x,P_1)>0$. Let $K$ be discretely valued.
 If nonzero vectors $v_1,\dots,v_i$ of $P_0$ have norms in distinct cosets of $\mathfrak c_K^{\Z}$ in $(0,\infty)$, the
-nonzero numbers among $\abs{\lambda_1}\norm{v_1},\dots,\abs{\lambda_i}\norm{v_i}$ are distinct. So the ultrametric
+nonzero numbers among $\abs{\lambda_1}\norm{v_1},\dots,\abs{\lambda_i}\norm{v_i}$ are distinct for all $\lambda_1,\dots,\lambda_i\in K$. So the ultrametric
 inequality gives $\norm{\sum_q\lambda_qv_q}=\max_q\abs{\lambda_q}\norm{v_q}$, the $v_q$ are independent, and $i\le m'$.
 Thus the nonzero values of the norm of $P_0$ lie in at most $m'$ cosets, and there are only finitely many values in
 $[\operatorname{dist}(x,P_1),\norm x]$. Hence $\norm{x-x'}=\operatorname{dist}(x,P_1)$ for some $x'\in P_1$.
@@ -185,8 +185,8 @@ complete: on the span of finitely many vectors the coefficients of a law are fix
 finitely many points, by interpolation, so a Cauchy sequence of laws converges pointwise to a law, in norm, as $W$ is
 complete. For $t\in\Gamma^n(P)$ the map $a\mapsto L_a(t)$ is continuous and linear, by Lemma~\ref{amb:lem:linearization}(1) and the uniqueness in it. So
 $\{a:\operatorname{amb}(a)\le N\}=\{a:\norm{L_a(t)}\le N\pi(t)\text{ for all }t\}$ is closed for each integer $N\ge1$. By
-hypothesis these sets cover the space, so by Baire's theorem one of them contains a ball of center $a_0$ and radius
-$\delta>0$. For $\norm a<\delta$, $\operatorname{amb}(a)\le\operatorname{amb}(a_0+a)+\operatorname{amb}(a_0)\le2N$. For $a\ne0$ choose
+hypothesis these sets cover the space, so by Baire's theorem one of them contains a ball of center $a'$ and radius
+$\delta>0$. For $\norm a<\delta$, $\operatorname{amb}(a)\le\operatorname{amb}(a'+a)+\operatorname{amb}(a')\le2N$. For $a\ne0$ choose
 $\lambda\in K^\times$ with $\abs\varpi\delta\le\abs\lambda\norm a<\delta$. Then
 $\operatorname{amb}(a)=\abs\lambda^{-1}\operatorname{amb}(\lambda a)\le(2N/(\abs\varpi\delta))\norm a$.
 

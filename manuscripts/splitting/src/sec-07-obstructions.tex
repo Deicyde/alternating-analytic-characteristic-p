@@ -35,7 +35,7 @@ Let $K$ be a nontrivially normed field of characteristic $p>0$, and let $k\ge p$
 is analytic at no point. The target $F$ admits no equivalent nonarchimedean norm.
 \item If $K$ is complete and not spherically complete, there are nonarchimedean Banach spaces $E,D$ for which $A^k_{E,D;K}$ is analytic at no point. They can be chosen as closed subspaces of
 \[
- \linf(\Lambda,K^{k+1})\quad\text{and}\quad\linf(\Lambda,K^k),
+ \linf(\Lambda;K^{k+1})\quad\text{and}\quad\linf(\Lambda;K^k),
 \]
 respectively, containing the corresponding $c_0$ spaces, with $\Lambda$ countable.
 \end{enumerate}
@@ -110,7 +110,7 @@ at no point by Theorem~\ref{thm:laurent}; so $(E_1,E_1)$ is not good for Banach 
 Proposition~\ref{fib:prop:split}(1),(2) neither $(\mathrm S^k_{E_1})$ nor $(\mathrm R^k_{E_1})$ holds. Since
 $\abs{K_1^\times}=\varrho^\Z$, Corollary~\ref{cor:discrete-targets} and Proposition~\ref{prop:homogeneous-lift} give the
 assertion about nonarchimedean $F$. The norm of $E_1$ takes values in $\abs{K_1}$, so $E_1$ has an orthonormal basis and
-is isometrically isomorphic to $c_0(I,K_1)$~\cite[\S1, Prop.~1]{Se}.
+is isometrically isomorphic to $c_0(I,K_1)$~\cite[\S1, Proposition~1]{Se}.
 \end{proof}
 
 \subsection{The \texorpdfstring{$\ell^r$}{l\textasciicircum r} threshold}\label{fib:ssec:local}
@@ -400,10 +400,10 @@ $\mathcal O$-linear combinations of each other, so the largest absolute value of
 $\mu_1\cdots\mu_l$. Let $T=\sum_qx_qy_q^{\mathsf T}$ be a finite representation, with costs
 $c_q=\norm{x_q}_\infty\norm{y_q}_\infty$ listed in decreasing order. The Cauchy--Binet formula and the ultrametric
 inequality bound every $l\times l$ minor of $T$ by $c_1\cdots c_l$. So $\mu_1\cdots\mu_l\le c_1\cdots c_l$ for
-$l\le2r$, and these $c_l$ are positive. Since $c-\mu\ge\mu\log(c/\mu)$ for $c,\mu>0$, Abel summation gives
+$l\le2r$, and these $c_l$ are positive. Since $c-\mu\ge\mu\ln(c/\mu)$ for $c,\mu>0$, Abel summation gives
 \[
- \sum_{l\le2r}(c_l-\mu_l)\ge\sum_{l\le2r}\mu_l\log\frac{c_l}{\mu_l}
- =\sum_{l\le2r}(\mu_l-\mu_{l+1})\log\frac{c_1\cdots c_l}{\mu_1\cdots\mu_l}\ge0 .
+ \sum_{l\le2r}(c_l-\mu_l)\ge\sum_{l\le2r}\mu_l\ln\frac{c_l}{\mu_l}
+ =\sum_{l\le2r}(\mu_l-\mu_{l+1})\ln\frac{c_1\cdots c_l}{\mu_1\cdots\mu_l}\ge0 .
 \]
 Hence $2\norm w_\pi\le2\sum_k\abs{a_k}=\sum_l\mu_l\le\sum_qc_q$, and taking the infimum over representations gives
 $2\norm w_\pi\le\norm{\alt^2_Dw}_\pi$.

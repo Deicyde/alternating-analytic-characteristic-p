@@ -275,7 +275,7 @@ subfield $\F_p((X))$.
 The proof of Theorem~\ref{thm:laurent} uses the hypothetical lift only on coordinatewise multiplication operators and
 only at the single form $\omega_{E_1}$. Moreover, Theorem~\ref{thm:FF}(1) needs only finitely supported test vectors with
 entries in $\{0,\pm1\}$. Both observations give a much smaller bad parameter space. Throughout this subsection
-$\kappa$, $k$, $\varrho$, $K_1$, $E_1$, $F_1$ and $\omega_{E_1}$ are as in Theorem~\ref{thm:laurent}, $c_0(\N,K_1)\subseteq E_1$ carries the
+$\kappa$, $k$, $\varrho$, $K_1$, $E_1$, $F_1$ and $\omega_{E_1}$ are as in Theorem~\ref{thm:laurent} and Lemma~\ref{lem:proj}, $c_0(\N,K_1)\subseteq E_1$ carries the
 supremum norm, and $\mu_a\in\cL(E_1,E_1)$ denotes multiplication by $a$.
 
 \begin{proposition}[multipliers on $c_0$]\label{lau:prop:c0-multipliers}
@@ -297,7 +297,7 @@ $V_{\mathrm{fin}}=\kappa^{(\N)}$ be the finitely supported sequences with entrie
 and $E_0$. Define $\Psi(a;x)=\eta\bigl(p(a_1,\dots,a_k)(x_1,\dots,x_k)\bigr)$ for $a,x\in V_{\mathrm{fin}}^k$. The proof of
 Lemma~\ref{lem:Psi} applies verbatim. The map $\Psi$ is $2k$\nobreakdash-linear over $\kappa$ and alternating in the last
 $k$ slots. Its inputs have supremum norm at most one, so~\eqref{eq:suppest} gives
-$\sdim\Psi(a;x)\le\lfloor kM_\varrho\norm p\rfloor$. The polarization points $a_\lambda=\sum_i\lambda_ib_i$, with
+$\sdim(\Psi(a;x))\le\lfloor kM_\varrho\norm p\rfloor$. The polarization points $a_\lambda=\sum_i\lambda_ib_i$, with
 $b_i\in V_{\mathrm{fin}}$, are finitely supported and hence lie in $c_0(\N,K_1)$, so the identity~\eqref{eq:Pol}, and in
 particular~\eqref{eq:Pol1}, follows from the diagonal identity as before. This contradicts Theorem~\ref{thm:FF}(1), since
 $k!=0$ in $\kappa$.
@@ -322,7 +322,7 @@ $a\mapsto \omega_{E_1}\circ(\mu_{1+a},\dots,\mu_{1+a})$, which is analytic at no
 \end{corollary}
 
 \begin{proof}
-For $a\in U$ every coordinate satisfies $\abs{1+a_i}=1$, so $\mu_{1+a}$ is an isometry of $E_1$. Its inverse
+For $a\in U$ every coordinate satisfies $\abs{1+a(i)}=1$, so $\mu_{1+a}$ is an isometry of $E_1$. Its inverse
 $\mu_{(1+a)^{-1}}=\sum_{n\ge0}(-\mu_a)^n$ is a power series of radius one in $a$, since $\mu_a^n=\mu_{a^n}$ has norm at most
 $\norm a^n$. Hence both transitions are analytic. If $\theta_a\in\Alt^k(\mathcal V_a;F_1)$ has coordinates $m_0(a)$ and
 $m_1(a)$ in the two induced charts, then $m_0(a)=m_1(a)\circ(\mu_{1+a},\dots,\mu_{1+a})$. With $m_1\equiv \omega_{E_1}$, this is the
@@ -330,7 +330,7 @@ map of Proposition~\ref{lau:prop:c0-multipliers} with $u_0=\id$, which is analyt
 \end{proof}
 
 
-The obstruction concerns the atlas obtained from the two analytic frames. The underlying pointwise bundle is trivial and has an analytic product structure; the failure is compatibility of that structure with the natural construction from all analytic frames. The complete target $F_1$ admits no equivalent nonarchimedean norm by Proposition~\ref{prop:nonultra}, so this example does not contradict Corollary~\ref{cor:discrete-targets}.
+The obstruction concerns the atlas obtained from the two analytic frames. The underlying pointwise bundle is trivial and has an analytic product structure; what fails is compatibility of that structure with the natural construction from all analytic frames. The complete target $F_1$ admits no equivalent nonarchimedean norm by Proposition~\ref{prop:nonultra}, so this example does not contradict Corollary~\ref{cor:discrete-targets}.
 
 \begin{corollary}[finite dimension is sharp for nonarchimedean bases]\label{lau:cor:dichotomy}
 Let $K=\F_q((X))$, where $q$ is a power of $p$, with an $X$\nobreakdash-adic absolute value, and let $k\ge p$. Let $P$ be a $K$\nobreakdash-Banach space admitting an equivalent nonarchimedean norm. The alternating construction preserves analytic bundles and their operator-valued analytic morphisms over every analytic manifold modeled on $P$, with arbitrary normed fibers, if and only if $P$ is finite-dimensional.

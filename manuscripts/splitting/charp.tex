@@ -129,7 +129,7 @@ formalized. Section~\ref{sec:verification} records the verification scope.}
 \makeatother
 \begin{document}
 \begin{abstract}
-The alternating-map bifunctor over a nontrivially normed field acts analytically on analytic bundles when
+The alternating-map bifunctor $\Alt^k$ over a nontrivially normed field $K$ acts analytically on analytic bundles when
 precomposition is analytic. For normed $E$ and $D$, precomposition is analytic for all Banach values exactly
 when one class vanishes: the class of the exact sequence of completed projective tensor and exterior powers of $E$,
 pushed along an evaluation map. When $k!=0$, no splitting of this sequence for $E=K^k$ with the maximum norm commutes with
@@ -442,7 +442,7 @@ in characteristic two. The degree-zero space is $F$. Products carry the maximum 
 a target fiber, $F$ a value space (a \emph{target fiber} in Corollary~\ref{cor:bundle-cases} and
 Appendix~\ref{app:laurent}), $G$ an intermediate space, and $P$ a base model or parameter space. \emph{Finite
 coordinates} means a bounded linear isomorphism with $K^d$; equivalently, a basis $e_1,\ldots,e_d$ with bounded coordinate functionals $e^*_1,\ldots,e^*_d$, which we also call finite continuous coordinates $(e_i,e^*_i)$; over a complete field this is finite dimension. Hats
-denote completions (Section~\ref{sec:duality}). Exponents are written $r$; $\ell^r$, lower $r$-estimates, $r$-norms
+denote completions (Section~\ref{sec:duality}). Exponents are written $r$; lower $r$-estimates, $r$-norms
 and $\ell^2$-domination of a family are defined in Section~\ref{sec:positive}, symmetric sequence spaces in
 Definition~\ref{obs:def:sequence-spaces}. A finite field $\kappa$ has $\abs\kappa$ elements. Condition~\textup{(L)} is
 fixed in Section~\ref{sec:sharpness}. A norm is \emph{nonarchimedean} if $\norm{x+y}\le\max(\norm x,\norm y)$. Every
@@ -624,7 +624,7 @@ wedge factor gives the intertwining identity and $\norm{\Lambda^k_\pi u}\le\norm
 action is the identity on $K$.
 \end{proof}
 
-If $F$ is complete, the same correspondence holds with the completion $\widehat{\Lambda^k_\pi E}$.
+If $F$ is complete, the same correspondence holds with the completion $\widehat\Lambda^k_\pi E$.
 
 The projective tensor product $X_1\otimes_\pi\dots\otimes_\pi X_n$ of normed spaces, and $\otimes^k_\pi E$ with $k$
 factors $E$, are defined in the same way with $\otimes$ in place of $\wedge$. As in Proposition~\ref{prop:exterior},
@@ -1078,12 +1078,12 @@ whenever two of the $x_a$ coincide, equivalently whenever $x_a=x_{a+1}$ for some
 $\norm\Psi\le1+\norm Q$, and such a $\Psi$ gives a lift $Q$ with $\norm Q\le1+\norm\Psi$.
 \end{corollary}
 
-\begin{corollary}[z-linear form]\label{ob:cor:z-linear}
+\begin{corollary}[$z$-linear form]\label{ob:cor:z-linear}
 Let $\delta>0$, and let $\nu\colon\hLambda^k_\pi E\to\widehat\otimes^k_\pi E$ be a homogeneous map, $\nu(cy)=c\,\nu(y)$ for $c\in K$,
 with $\widehat\wedge^k_E\circ\nu=\id$ and $\norm{\nu(y)}\le(1+\delta)\norm y$; it exists by Lemma~\ref{ob:lem:metric-surjection},
 choosing $\nu(y)$ for one point $y$ of each orbit $K^\times y$, $y\ne0$, and extending homogeneously. Put
 $\Omega^\nu_<=\ev\circ\nu\circ j_\Lambda-Q^\sharp_<\colon\Lambda^k_KV\to\Mult^k$. Then $\Omega^\nu_<$ takes values in $\Mult^k_0$, is
-homogeneous, and is \emph{z-linear}:
+homogeneous, and is \emph{$z$-linear}:
 \[
  \Bigl\lVert\Omega^\nu_<\Bigl(\sum_iy_i\Bigr)-\sum_i\Omega^\nu_<(y_i)\Bigr\rVert\le2(1+\delta)\sum_i\norm{y_i}_\pi
 \]
@@ -1259,7 +1259,7 @@ $u_1,\dots,u_k\in\cL(E,D)$ define $\Lsym(u_1,\dots,u_k)\in\cL(\Lambda^k_\pi E,\L
 \end{equation}
 The right side is alternating in $(x_b)$, since the terms for $\sigma$ and $\sigma\circ(a\ b)$ cancel when $x_a=x_b$; by
 Proposition~\ref{prop:exterior}, $\Lsym$ is a bounded symmetric $k$\nobreakdash-linear map with
-$\Lsym(u,\dots,u)=k!\,\Lambda^k_\pi u$. If $k!\ne0$, $\Lsym/k!$ is a symmetric lift, the normalized alternatization of
+$\Lsym(u,\dots,u)=k!\,\Lambda^k_\pi u$. If $k!\ne0$, $\Lsym/k!$ is a symmetric lift, the normalized antisymmetrization of
 Remark~\ref{rem:FFunit}.
 
 \begin{proposition}[forced asymmetry]\label{can:prop:asymmetry}
@@ -1442,8 +1442,8 @@ $(\mathrm R^n_E)$, with $\norm s\le n!\,C^{n-1}$ and $\norm\rho\le C^{n-1}$. If 
 Its norm is at most the sum of $n!\,(c_1!\cdots c_m!)^{-1}C^{m-1}(1+2C)^{n-m}$ over the compositions
 $c=(c_1,\dots,c_m)$ of $n$ into positive parts.
 \end{enumerate}
-The proof is in Appendix~\ref{app:ordering}.
 \end{proposition}
+The proof is in Appendix~\ref{app:ordering}.
 
 By Theorem~\ref{fib:thm:lower}(1), the hypothesis holds with $C=C_\sharp$ for every family satisfying~\eqref{fib:eq:lower}.
 
@@ -1457,9 +1457,9 @@ Let $1\le r<\infty$. A normed space $D$ has an equivalent $r$-norm if and only i
 \begin{equation}\label{spl:eq:r-norm}
  \Bigl\lVert\sum_t\xi_ty_t\Bigr\rVert\le C\Bigl(\sum_t\abs{\xi_t}^r\Bigr)^{1/r}\max_t\norm{y_t}
 \end{equation}
-for all finite families $(\xi_t)$ in $K$ and $(y_t)$ in $D$ with a common index set. The proof is in
-Appendix~\ref{app:ordering}.
+for all finite families $(\xi_t)$ in $K$ and $(y_t)$ in $D$ with a common index set.
 \end{proposition}
+The proof is in Appendix~\ref{app:ordering}.
 
 \begin{theorem}[relative ordering splittings]\label{spl:thm:relative-ordering}
 Let $E$ be a normed space with an $\ell^2$-dominated linearly independent family $(e_t)_{t\in\Sigma}$ whose span $V$ is
@@ -1471,8 +1471,8 @@ extends to a bounded linear map $w\colon E\to\ell^r(\Sigma,\widehat K)$, which i
 \item If $D$ has an equivalent $r$-norm for some $r\in(2,\infty)$, then $(E,D)$ is good for Banach values in every degree,
 and good in every degree if $E=V$.
 \end{enumerate}
-The proof is in Appendix~\ref{app:ordering}.
 \end{theorem}
+The proof is in Appendix~\ref{app:ordering}.
 
 \begin{corollary}\label{spl:cor:relative-ordering-na}
 Let $E$ be as in Theorem~\ref{spl:thm:relative-ordering}, and let $D$ have an equivalent nonarchimedean norm. Then
@@ -1668,7 +1668,7 @@ By Theorem~\ref{cmb:thm:column} the condition holds in every degree, and Proposi
 goodness in every degree.
 \end{proof}
 
-\paragraph{Split operators.}
+\paragraph{\textit{Split operators.}}
 For bounded linear $w\colon E\to G$ and $n\ge1$, a \emph{section for $w$ in degree $n$} is a map $s$ as in
 Definition~\ref{ob:def:split-operators} with $\widehat\wedge^n_G\circ s=\Lambda^n_\pi w$, and a \emph{retraction for $w$
 in degree $n$} is a map $\rho$ with $\rho\circ\alt^n_E=\Lambda^n_\pi w$. In degree $0$ both are $\id_K$,
@@ -2166,7 +2166,7 @@ Let $K$ be a nontrivially normed field of characteristic $p>0$, and let $k\ge p$
 is analytic at no point. The target $F$ admits no equivalent nonarchimedean norm.
 \item If $K$ is complete and not spherically complete, there are nonarchimedean Banach spaces $E,D$ for which $A^k_{E,D;K}$ is analytic at no point. They can be chosen as closed subspaces of
 \[
- \linf(\Lambda,K^{k+1})\quad\text{and}\quad\linf(\Lambda,K^k),
+ \linf(\Lambda;K^{k+1})\quad\text{and}\quad\linf(\Lambda;K^k),
 \]
 respectively, containing the corresponding $c_0$ spaces, with $\Lambda$ countable.
 \end{enumerate}
@@ -2241,7 +2241,7 @@ at no point by Theorem~\ref{thm:laurent}; so $(E_1,E_1)$ is not good for Banach 
 Proposition~\ref{fib:prop:split}(1),(2) neither $(\mathrm S^k_{E_1})$ nor $(\mathrm R^k_{E_1})$ holds. Since
 $\abs{K_1^\times}=\varrho^\Z$, Corollary~\ref{cor:discrete-targets} and Proposition~\ref{prop:homogeneous-lift} give the
 assertion about nonarchimedean $F$. The norm of $E_1$ takes values in $\abs{K_1}$, so $E_1$ has an orthonormal basis and
-is isometrically isomorphic to $c_0(I,K_1)$~\cite[\S1, Prop.~1]{Se}.
+is isometrically isomorphic to $c_0(I,K_1)$~\cite[\S1, Proposition~1]{Se}.
 \end{proof}
 
 \subsection{The \texorpdfstring{$\ell^r$}{l\textasciicircum r} threshold}\label{fib:ssec:local}
@@ -2531,10 +2531,10 @@ $\mathcal O$-linear combinations of each other, so the largest absolute value of
 $\mu_1\cdots\mu_l$. Let $T=\sum_qx_qy_q^{\mathsf T}$ be a finite representation, with costs
 $c_q=\norm{x_q}_\infty\norm{y_q}_\infty$ listed in decreasing order. The Cauchy--Binet formula and the ultrametric
 inequality bound every $l\times l$ minor of $T$ by $c_1\cdots c_l$. So $\mu_1\cdots\mu_l\le c_1\cdots c_l$ for
-$l\le2r$, and these $c_l$ are positive. Since $c-\mu\ge\mu\log(c/\mu)$ for $c,\mu>0$, Abel summation gives
+$l\le2r$, and these $c_l$ are positive. Since $c-\mu\ge\mu\ln(c/\mu)$ for $c,\mu>0$, Abel summation gives
 \[
- \sum_{l\le2r}(c_l-\mu_l)\ge\sum_{l\le2r}\mu_l\log\frac{c_l}{\mu_l}
- =\sum_{l\le2r}(\mu_l-\mu_{l+1})\log\frac{c_1\cdots c_l}{\mu_1\cdots\mu_l}\ge0 .
+ \sum_{l\le2r}(c_l-\mu_l)\ge\sum_{l\le2r}\mu_l\ln\frac{c_l}{\mu_l}
+ =\sum_{l\le2r}(\mu_l-\mu_{l+1})\ln\frac{c_1\cdots c_l}{\mu_1\cdots\mu_l}\ge0 .
 \]
 Hence $2\norm w_\pi\le2\sum_k\abs{a_k}=\sum_l\mu_l\le\sum_qc_q$, and taking the infimum over representations gives
 $2\norm w_\pi\le\norm{\alt^2_Dw}_\pi$.
@@ -2577,7 +2577,7 @@ Banach values in degree $k$, and $(\mathrm S^k_E)$, $(\mathrm R^k_E)$ and $(\Gam
 
 \begin{proof}
 For $E=\ell^r$ we have $\varphi_E(m)=m^{1/r}$, so $\varphi_E(m)^2\le m$ when $r\ge2$, and for $E=c_0$ we have
-$\varphi_E(m)=1$; in both cases $c_{00}$ is dense. If one of the pairs were good in a degree $k\ge p$, or one of the
+$\varphi_E(m)=1$; in both cases $c_{00}$ is dense. If one of the pairs were good for Banach values in a degree $k\ge p$, or one of the
 splittings held, Theorem~\ref{cls:thm:symmetric} would give $c\,m\ln m\le\varphi_E(m)^2\le Cm$ for every $m$, which
 fails for large $m$.
 \end{proof}
@@ -2765,7 +2765,7 @@ The proof is in Appendix~\ref{app:rigid}. By Proposition~\ref{bey:prop:one-dim}(
 $u_0=\id_{\fX_\alpha}$, every bounded linear functional on $\fX_\alpha$ is zero.
 
 \begin{theorem}\label{bey:thm:rigid-good}
-Let $\kappa$ be a finite field of characteristic $p$ and $K=\kappa((X))$, with the absolute value of condition~(L) of
+Let $\kappa$ be a finite field of characteristic $p$ and $K=\kappa((X))$, with the absolute value of condition~\textup{(L)} of
 Section~\ref{sec:sharpness}. For suitable choices in the construction of Theorem~\ref{bey:thm:rigid}, the Banach space
 $\fX=\fX_1$ has the following properties.
 \begin{enumerate}
@@ -2781,7 +2781,7 @@ forcing through $L^r$-valued readouts (Corollary~\ref{rig:cor:readout}) instead 
 Section~\ref{sec:sharpness}.
 
 \begin{theorem}\label{bey:thm:rigid-sum}
-Let $\kappa$ be a finite field of characteristic $p$ and $K=\kappa((X))$, with the absolute value of condition~(L).
+Let $\kappa$ be a finite field of characteristic $p$ and $K=\kappa((X))$, with the absolute value of condition~\textup{(L)}.
 Let $\fX_1,\fX_2,\dots$ be the spaces of Theorem~\ref{bey:thm:rigid}, built with the choices of
 Theorem~\ref{bey:thm:rigid-good}, and let $E$ be the completed $\ell^1$-sum of the $\fX_\alpha$, with the norm
 $\norm x=\sum_\alpha\norm{x_\alpha}$ for $x=(x_\alpha)_{\alpha\ge1}$.
@@ -3023,7 +3023,7 @@ For $n\ge1$, $c_j(\beta)<\infty$ if and only if $h\mapsto\Lambda^j_\pi u_\beta(h
 \begin{aligned}
  (\mathrm G_j)\colon\ &\text{for every sequence $(\beta_n)_{n\ge1}$ with $\beta_n\in\Mult^n(P;\cL(E,\widehat D))$ and
  $\norm{\beta_n}\le1$,}\\
- &\text{every $c_j(\beta_n)$ is finite and $\limsup_{n\to\infty}c_j(\beta_n)^{1/n}<\infty$.}
+ &\text{every $c_j(\beta_n)$ is finite and $\limsup\nolimits_{n\to\infty}c_j(\beta_n)^{1/n}<\infty$.}
 \end{aligned}
 \end{equation}
 
@@ -3363,7 +3363,7 @@ Lemma~\ref{fib:lem:marking}, which assumes~\textup{(L)}.
 
 The questions below concern $\operatorname{char}K=p>0$ and $k\ge p$. For $1<r<\infty$ and $1\le b\le\infty$, the
 symmetric sequence space $\ell^{r,b}$ (Definition~\ref{obs:def:sequence-spaces}) is the closure of $c_{00}$ in the space
-of all $x\in\linf(\N,K)$ with $\sup_n\norm{x1_{[n]}}_{r,b}<\infty$, where on $c_{00}$
+of all $x\in\linf(\N,K)$ with $\sup_n\norm{x1_{[n]}}_{r,b}<\infty$, where on $c_{00}$,
 $\norm x_{r,b}=c_{r,b}\bigl(\sum_{n\ge1}n^{b/r-1}(x^{**}_n)^b\bigr)^{1/b}$ for $b<\infty$,
 $\norm x_{r,\infty}=c_{r,\infty}\sup_{n\ge1}n^{1/r}x^{**}_n$, $x^{**}_n$ is the average of the $n$ largest values of
 $\abs{x(t)}$, and $c_{r,b}>0$ makes $\norm{e_1}_{r,b}=1$.
@@ -3794,7 +3794,7 @@ For a Banach space $W$, Definition~\ref{amb:def:aa} says: $f$ is AA with radius 
 \begin{remark}\label{amb:rem:splitting}
 This is the link with the title of the paper. Let $W$ be Banach and $f$ AA at $x_0$ with radius $R$, bound $\mathfrak b>0$ and coefficient laws $a_n$. Let $Z_f$ be the completion of the pushout~\eqref{amb:eq:pushout} of $f$, with its isometry $j_f$ (classes $[v,y]$, $j_f(v)=[v,0]$, $y=(y_n)_n$, and $\iota_n$ the inclusion of the $n$-th summand, as there). Then $f$ is analytic with radius $R$ if and only if $j_f$ has a bounded linear retraction.
 
-\emph{Step 1 (a retraction gives an expansion).} In $Z_f$ we have $[L_{a_n}(t),0]=[0,\iota_nt]$ for $t\in\Gamma^n(P)$, and $\norm{[0,\iota_ny]}\le \mathfrak bR^{-n}\pi(y)$. If $\mathsf r$ is a retraction, the maps $q_n(h_1,\dots,h_n)=\mathsf r[0,\iota_n(h_1\otimes\dots\otimes h_n)]$ have norm at most $\norm{\mathsf r}\mathfrak bR^{-n}$ and diagonals $a_n$, so they expand $f$ in $W$.
+\emph{Step 1 (a retraction gives an expansion).} In $Z_f$ we have $[L_{a_n}(t),0]=[0,\iota_nt]$ for $t\in\Gamma^n(P)$, and $\norm{[0,\iota_ny_n]}\le \mathfrak bR^{-n}\pi(y_n)$. If $\mathsf r$ is a retraction, the maps $q_n(h_1,\dots,h_n)=\mathsf r[0,\iota_n(h_1\otimes\dots\otimes h_n)]$ have norm at most $\norm{\mathsf r}\mathfrak bR^{-n}$ and diagonals $a_n$, so they expand $f$ in $W$.
 
 \emph{Step 2 (an expansion gives a retraction).} Let $q_n\colon P^n\to W$ expand $f$ with radius $R$ and $\norm{q_n}\le \mathfrak b'R^{-n}$. By Lemma~\ref{lem:unique} on lines, $q_n(h,\dots,h)=a_n(h)$, so the linearization $q_n^\otimes$ of $q_n$ on $P^{\otimes n}$ agrees with $L_{a_n}$ on powers, hence on $\Gamma^n(P)$. So $\mathsf r[v,y]=v+\sum_nq_n^\otimes(y_n)$ is well defined on the pushout, bounded by $\max(1,\mathfrak b'/\mathfrak b)$, and extends to a retraction of $j_f$ on $Z_f$.
 
@@ -4195,7 +4195,7 @@ $\delta:=\inf_{h\in H}\norm{v-h}>0$. Write $x=g(x)v+h$ with $h\in H$. If $g(x)\n
 \]
 Thus $\abs{g(x)}\le\delta^{-1}\norm x$ for every $x$, proving boundedness.
 
-Choose a basis of $U$. Its coordinate functionals are now bounded, so the coordinate map
+Choose a basis $(e_i)$ of $U$. Its coordinate functionals are now bounded, so the coordinate map
 $U\to\mathbb K^n$, with the max norm on $\mathbb K^n$, is bounded. The inverse map
 $(c_i)\mapsto\sum_ic_ie_i$ is bounded by $\sum_i\norm{e_i}$. Hence $U$ is bi-Lipschitz equivalent to the complete
 space $\mathbb K^n$, and is itself complete.
@@ -4456,7 +4456,7 @@ $b_1,\dots,b_k\in A$ and $x\in V^k$, but $\Theta'(\bar a,\dots,\bar a;y)=y_1\wed
 The finite-field obstruction below requires only~\eqref{eq:Pol1}, which follows from either~\eqref{eq:Pw}
 or~\eqref{eq:Pol}. The distinction between the latter two remains important: over $\F_q$ they need not agree when
 $k>q$. The lift constructed in Appendix~\ref{sec:laurent} nevertheless satisfies the full identity~\eqref{eq:Pol} in every
-degree: the identity is polarized over an infinite Laurent-series field before constant coefficients are taken
+degree: the identity is polarized over an infinite Laurent series field before constant coefficients are taken
 (Lemma~\ref{lem:Psi}).
 
 \subsection{Statement and proof strategy}
@@ -4657,7 +4657,7 @@ M=\begin{pmatrix}
 \vdots&\ddots&\ddots&\vdots\\
 \chi(\tau')&\cdots&\chi(\tau')&\chi(\tau)
 \end{pmatrix}
-=\chi(\tau')\,\mathbf 1\mathbf 1^{\mathsf T}+\delta\,U,
+=\chi(\tau')\,\mathbf 1\mathbf 1^{\mathsf T}+\delta\,U.
 \]
 The rows vary only slot $\alpha$; each column fixes all the other slots, including the chosen value in slot $\beta$.
 Thus $M$ is a submatrix of the flattening of this one array $\Omega_\omega$ along slot $\alpha$. Lemma~\ref{lem:flat}
@@ -4734,7 +4734,7 @@ Lemma~\ref{lem:D} are trivial.
 \end{remark}
 
 \begin{remark}[when $k!$ is invertible]\label{rem:FFunit}
-The vanishing of $k!$ is essential. If instead $k!\ne0$ in $L$, the \emph{normalized alternatization}
+The vanishing of $k!$ is essential. If instead $k!\ne0$ in $L$, the \emph{normalized antisymmetrization}
 \[
 \Psi_{\mathrm{alt}}(u;x):=\frac1{k!}\sum_{\sigma\in S_k}(u_{\sigma(1)}x_1)\wedge\dots\wedge(u_{\sigma(k)}x_k)
 \]
@@ -5025,7 +5025,7 @@ subfield $\F_p((X))$.
 The proof of Theorem~\ref{thm:laurent} uses the hypothetical lift only on coordinatewise multiplication operators and
 only at the single form $\omega_{E_1}$. Moreover, Theorem~\ref{thm:FF}(1) needs only finitely supported test vectors with
 entries in $\{0,\pm1\}$. Both observations give a much smaller bad parameter space. Throughout this subsection
-$\kappa$, $k$, $\varrho$, $K_1$, $E_1$, $F_1$ and $\omega_{E_1}$ are as in Theorem~\ref{thm:laurent}, $c_0(\N,K_1)\subseteq E_1$ carries the
+$\kappa$, $k$, $\varrho$, $K_1$, $E_1$, $F_1$ and $\omega_{E_1}$ are as in Theorem~\ref{thm:laurent} and Lemma~\ref{lem:proj}, $c_0(\N,K_1)\subseteq E_1$ carries the
 supremum norm, and $\mu_a\in\cL(E_1,E_1)$ denotes multiplication by $a$.
 
 \begin{proposition}[multipliers on $c_0$]\label{lau:prop:c0-multipliers}
@@ -5047,7 +5047,7 @@ $V_{\mathrm{fin}}=\kappa^{(\N)}$ be the finitely supported sequences with entrie
 and $E_0$. Define $\Psi(a;x)=\eta\bigl(p(a_1,\dots,a_k)(x_1,\dots,x_k)\bigr)$ for $a,x\in V_{\mathrm{fin}}^k$. The proof of
 Lemma~\ref{lem:Psi} applies verbatim. The map $\Psi$ is $2k$\nobreakdash-linear over $\kappa$ and alternating in the last
 $k$ slots. Its inputs have supremum norm at most one, so~\eqref{eq:suppest} gives
-$\sdim\Psi(a;x)\le\lfloor kM_\varrho\norm p\rfloor$. The polarization points $a_\lambda=\sum_i\lambda_ib_i$, with
+$\sdim(\Psi(a;x))\le\lfloor kM_\varrho\norm p\rfloor$. The polarization points $a_\lambda=\sum_i\lambda_ib_i$, with
 $b_i\in V_{\mathrm{fin}}$, are finitely supported and hence lie in $c_0(\N,K_1)$, so the identity~\eqref{eq:Pol}, and in
 particular~\eqref{eq:Pol1}, follows from the diagonal identity as before. This contradicts Theorem~\ref{thm:FF}(1), since
 $k!=0$ in $\kappa$.
@@ -5072,7 +5072,7 @@ $a\mapsto \omega_{E_1}\circ(\mu_{1+a},\dots,\mu_{1+a})$, which is analytic at no
 \end{corollary}
 
 \begin{proof}
-For $a\in U$ every coordinate satisfies $\abs{1+a_i}=1$, so $\mu_{1+a}$ is an isometry of $E_1$. Its inverse
+For $a\in U$ every coordinate satisfies $\abs{1+a(i)}=1$, so $\mu_{1+a}$ is an isometry of $E_1$. Its inverse
 $\mu_{(1+a)^{-1}}=\sum_{n\ge0}(-\mu_a)^n$ is a power series of radius one in $a$, since $\mu_a^n=\mu_{a^n}$ has norm at most
 $\norm a^n$. Hence both transitions are analytic. If $\theta_a\in\Alt^k(\mathcal V_a;F_1)$ has coordinates $m_0(a)$ and
 $m_1(a)$ in the two induced charts, then $m_0(a)=m_1(a)\circ(\mu_{1+a},\dots,\mu_{1+a})$. With $m_1\equiv \omega_{E_1}$, this is the
@@ -5080,7 +5080,7 @@ map of Proposition~\ref{lau:prop:c0-multipliers} with $u_0=\id$, which is analyt
 \end{proof}
 
 
-The obstruction concerns the atlas obtained from the two analytic frames. The underlying pointwise bundle is trivial and has an analytic product structure; the failure is compatibility of that structure with the natural construction from all analytic frames. The complete target $F_1$ admits no equivalent nonarchimedean norm by Proposition~\ref{prop:nonultra}, so this example does not contradict Corollary~\ref{cor:discrete-targets}.
+The obstruction concerns the atlas obtained from the two analytic frames. The underlying pointwise bundle is trivial and has an analytic product structure; what fails is compatibility of that structure with the natural construction from all analytic frames. The complete target $F_1$ admits no equivalent nonarchimedean norm by Proposition~\ref{prop:nonultra}, so this example does not contradict Corollary~\ref{cor:discrete-targets}.
 
 \begin{corollary}[finite dimension is sharp for nonarchimedean bases]\label{lau:cor:dichotomy}
 Let $K=\F_q((X))$, where $q$ is a power of $p$, with an $X$\nobreakdash-adic absolute value, and let $k\ge p$. Let $P$ be a $K$\nobreakdash-Banach space admitting an equivalent nonarchimedean norm. The alternating construction preserves analytic bundles and their operator-valued analytic morphisms over every analytic manifold modeled on $P$, with arbitrary normed fibers, if and only if $P$ is finite-dimensional.
@@ -5206,7 +5206,7 @@ $\lambda\in K'$.
 \end{corollary}
 
 \begin{proof}
-Theorem~\ref{thm:ingleton} with $V=K'$, $V_0=K_1$, $T_0=\id$ and $C=1$; its hypotheses hold by (H1) and (H2).
+Apply Theorem~\ref{thm:ingleton} with $V=K'$, $V_0=K_1$, $T_0=\id$ and $C=1$; its hypotheses hold by (H1) and (H2).
 \end{proof}
 
 \begin{samepage}
@@ -5952,14 +5952,14 @@ chain-generator inclusion already proved. Coordinatewise multiplication defines 
 $\rho\mapsto\rho x^r$ from $\linf(\Lambda,K)$ to $E$. Consequently
 \[
  \begin{split}
- \Phi(t^1,\dots,t^k,c,r^1,\dots,r^k)
-   =P(u^1_{t^1},\dots,u^k_{t^k})(m_c)(r^1x^1,\dots,r^kx^k)
+ \Phi(t^1,\dots,t^k,c,\rho^1,\dots,\rho^k)
+   =P(u^1_{t^1},\dots,u^k_{t^k})(m_c)(\rho^1x^1,\dots,\rho^kx^k)
  \end{split}
 \]
 is a bounded $(2k+1)$\nobreakdash-linear scalar form on $\linf(\Lambda,K)$, with bound
 \[
  \norm P\prod_{s=1}^k\bigl(\norm{g^s}\norm{\xi_s}\bigr)
-       \prod_{s=1}^k\norm{t^s}\,\norm c\,\prod_{s=1}^k\norm{r^s}.
+       \prod_{s=1}^k\norm{t^s}\,\norm c\,\prod_{s=1}^k\norm{\rho^s}.
 \]
 The set $\Lambda$ is countably infinite, so Lemma~\ref{scalar:tail} gives
 $\Phi(e_i,\dots,e_i)\to0$ outside finite sets. For $i\in T$ we have
@@ -6237,9 +6237,9 @@ $L$\nobreakdash-multilinear map $\prod_iH_i\to Z$, with the same norm. Indeed, a
 vectors in $E_i$. A telescoping expansion and the multilinear bound make the resulting values Cauchy,
 independently of the approximations. The bound persists in the limit, and density of $K$ in $L$ gives
 $L$\nobreakdash-linearity in each slot. In the applications below the extended codomain is the complete
-space $L$ or $A$, while membership of values on the original inputs in the smaller spaces is retained.
+space $L$ or the algebra $A$ defined next, while membership of values on the original inputs in the smaller spaces is retained.
 
-Put $L=\F_p((t))$, the completion of $K$, and consider the normed $L$\nobreakdash-algebra
+Consider the normed $L$\nobreakdash-algebra
 \[
 A=L[\epsilon]/(\epsilon^p),\qquad e_i=\epsilon^i\quad(0\le i<p),
 \]
@@ -6416,7 +6416,7 @@ E_k=E\oplus K^r,\qquad D_k=D\oplus K^r
 with maximum norms. Their completions have dimension $k$ over $L$. Determinants of tuples from $E_k$
 still span $\spn_K\{1,a_0,\ldots,a_{p-1}\}$, so extraction of the top-degree coefficient identifies
 \begin{equation}\label{dom:padded-coefficients}
-\Alt^k(E_k;G)=C\det_k
+\Alt^k(E_k;G)=C\det\nolimits_k
 \end{equation}
 isometrically. In particular, the coefficient takes values in $C$, a fact needed to retain the preceding
 obstruction after increasing the degree.
@@ -6424,7 +6424,7 @@ obstruction after increasing the degree.
 By Lemma~\ref{dom:rigid}, the extension of every bounded endomorphism of $E_k$ to its
 $L$\nobreakdash-completion $A\oplus L^r$ has block form
 \[
-\begin{pmatrix}sI_p&B\\0&T\end{pmatrix},\qquad s\in K,\quad T\in M_r(K).
+\begin{pmatrix}sI_p&\ast\\0&T\end{pmatrix},\qquad s\in K,\quad T\in M_r(K).
 \]
 The scalar $s$ and entries of $T$ are bounded linear functions of the endomorphism, as is seen by
 evaluation on the standard basis. Its determinant is $s^p\det T$, so its action on
@@ -6640,7 +6640,7 @@ spherically complete norm: this target has exactly such a norm.
 %% ---- begin app-J-ordering.tex
 \section{Ordering splittings}\label{app:ordering}
 
-Throughout, $K$ is a nontrivially normed field, $\Sigma$ is a totally ordered set, and $\vartheta\in K$ is the fixed
+Throughout, $K$ is a nontrivially normed field, $\Sigma$ is a totally ordered set, and $\vartheta\in K$ is a fixed
 element with $0<\abs\vartheta<1$.
 
 \subsection{Lower estimates}\label{ord:ssec:lower}
@@ -7107,7 +7107,7 @@ $\gamma$.
 \begin{proof}
 For $x_1,\dots,x_k\in E$, expansion along the rows $\gamma_1,\gamma_2$ gives
 \[
- \det(x_b(c_a))_{a,b}=\sum_{b\ne b'}x_b(c_{\gamma_1})x_{b'}(c_{\gamma_2})\det_{bb'}(x),
+ \det(x_b(c_a))_{a,b}=\sum_{b\ne b'}x_b(c_{\gamma_1})x_{b'}(c_{\gamma_2})\det\nolimits_{bb'}(x),
 \]
 where $\det_{bb'}(x)$, the sum of
 $\sgn(\sigma)\prod_{a\ne\gamma_1,\gamma_2}x_{\sigma(a)}(c_a)$ over the permutations with $\sigma(\gamma_1)=b$ and
@@ -7136,7 +7136,7 @@ $\lambda_1\cdots\lambda_k$ (Lemma~\ref{lem:idprinc}) and applying $\coeff_0\circ
  =\sum_{\sigma\in S_k}\det\bigl((b_{\sigma(j)}x_j)(c_i)\bigr)_{i,j},
 \end{equation}
 since these determinants lie in $\F_p$. The proofs of Lemmas~\ref{lem:H}, \ref{lem:C} and~\ref{lem:D} use only
-multilinearity, alternation and~\eqref{fib:eq:pol1} of the map $\Psi$ of Appendix~\ref{app:FF}, and the
+multilinearity, alternation and~\eqref{eq:Pol1} of the map $\Psi$ of Appendix~\ref{app:FF}, and the
 expansion~\eqref{eq:expand}. For $\Xi$ the coefficient function
 $T(d;y;c)=\Xi(e_{d_1},\dots,e_{d_k};e_{y_1},\dots,e_{y_k})(c)$ takes values in the finite field $\kappa$
 and~\eqref{eq:expand} follows from $\F_p$\nobreakdash-multilinearity, the inputs there having entries in $\{0,\pm1\}$; so
@@ -7415,7 +7415,7 @@ $\widetilde Q(a_1,\dots,a_k)=Q(\mu_{a_1},\dots,\mu_{a_k})$, a $k$\nobreakdash-li
 \end{equation}
 Since $Q(u,\dots,u)=\Lambda^k_\pi u$, $\widetilde Q$ satisfies~\eqref{frc:eq:multiplier-lift}; since $\norm{e_t}_E=1$,
 $\norm y_\infty\le\norm y_D$ and $\norm{\mu_{e_t}}_{E\to D}=1$ (Lemma~\ref{obs:lem:multiplier}(1),(3)), it is a multiplier
-lift with $G=E$, as $\norm{\widetilde Q(e_{a_1},\dots,e_{a_k})}\le C_Q\le\varrho^{-l_0}$. The rest of the proof uses $Q$
+lift with $G=E$, as $\norm{\widetilde Q(e_{t_1},\dots,e_{t_k})}\le C_Q\le\varrho^{-l_0}$. The rest of the proof uses $Q$
 only through these properties of $\widetilde Q$ and~\eqref{frc:eq:mult-bound}.
 
 \emph{Step 1 (configuration).} Assume first:
@@ -7909,8 +7909,8 @@ $(E^{(l)},D^{(l)})$, and $n^{(l)}$ its least missing element, or $\infty$ if the
 Lemma~\ref{dgr:lem:lines}(1),(2), $\fD^{(0)}=\fD$ and $n^{(0)}=n$.
 
 \emph{Step 2 (the first failure does not move).} The pair $(E^{(l+1)},D^{(l+1)})$ is a retract of $(E^{(l)},D^{(l)})$,
-so $\fD^{(l)}\subseteq\fD^{(l+1)}$ and $n^{(l)}\le n^{(l+1)}$ by Lemma~\ref{dgr:lem:lines}(1). If $i<n^{(l+1)}$, then
-$1,\dots,i\in\fD^{(l+1)}$, so $i\in\fD^{(l)}$ by Lemma~\ref{dgr:lem:lines}(3); hence $n^{(l)}\ge n^{(l+1)}$. By induction
+so $\fD^{(l)}\subseteq\fD^{(l+1)}$ and $n^{(l)}\le n^{(l+1)}$ by Lemma~\ref{dgr:lem:lines}(1). If $j<n^{(l+1)}$, then
+$1,\dots,j\in\fD^{(l+1)}$, so $j\in\fD^{(l)}$ by Lemma~\ref{dgr:lem:lines}(3); hence $n^{(l)}\ge n^{(l+1)}$. By induction
 $n^{(l)}=n$ for every $l\le d$.
 
 \emph{Step 3 (descent).} Suppose that $k\in\fD$ with $n<k\le n+d$, and put $i=k-n$. By
@@ -7995,7 +7995,7 @@ $n$-linear of norm at most $N_{q,m}\norm s^m$.
 
 \emph{Step 3 ($\Xi_s$ is alternating).} For a listing $\lambda$ of $\{1,\dots,n\}$, cut into $m$ consecutive groups of $q$
 entries, let $\Phi(\lambda)=\sgn(\lambda)\,\Theta\bigl(s(x_{\lambda_1}\wedge\dots\wedge x_{\lambda_q})\otimes
-s(x_{\lambda_{q+1}}\wedge\dots\wedge x_{\lambda_{2q}})\otimes\dots\bigr)$. Permuting entries inside a group changes
+s(x_{\lambda_{q+1}}\wedge\dots\wedge x_{\lambda_{2q}})\otimes\cdots\bigr)$. Permuting entries inside a group changes
 $\sgn(\lambda)$ and that group's wedge by the same sign, so $\Phi(\lambda)$ is unchanged; and the term of a partition is
 $\Phi(\lambda)$ for $\lambda$ listing $C_1$, then $C_2$, and so on. Let $x_a=x_b$ with $a\ne b$. The terms with $a$ and
 $b$ in one block vanish. Exchanging $a$ and $b$ is an involution without fixed points on the partitions that separate
@@ -8790,7 +8790,7 @@ isometric isomorphism onto $\cL(E,E)$ from the space $\linf$ of bounded sequence
 order, $E_\alpha=D_\alpha=\fX_\alpha$, $D=E$, inclusions $\mathrm{in}_\alpha$, block projections $\mathrm{pr}_\alpha$,
 $J'_\alpha=\mathrm{in}_\alpha$, $\mathcal U=\cL(E,E)$, $u_\alpha=\mathrm{pr}_\alpha u\,\mathrm{in}_\alpha$ and $c=C=1$:
 $\norm{u_\alpha}\le\norm u$ and $ux=\sum_\alpha\mathrm{in}_\alpha u_\alpha\mathrm{pr}_\alpha x$ by Step~1, and for
-$n\le k$, since $\cL(\fX_\alpha,\fX_\alpha)=K\id_{\fX_\alpha}$ with $\id_{\fX_\alpha}\ne0$,
+$n\le k$, since $\cL(\fX_\alpha,\fX_\alpha)=K\,\id_{\fX_\alpha}$ with $\id_{\fX_\alpha}\ne0$,
 Proposition~\ref{bey:prop:one-dim}(1) with $u_0=\id_{\fX_\alpha}$ gives the lift
 $Q^\alpha_n(\theta_1\id_{\fX_\alpha},\dots,\theta_n\id_{\fX_\alpha})=\theta_1\cdots\theta_n\Lambda^n_\pi\id_{\fX_\alpha}$,
 $\theta_j\in K$, which satisfies $Q^\alpha_n(v,\dots,v)=\Lambda^n_\pi v$ and $\norm{Q^\alpha_n}\le1$. So $(E,E)$ is good
@@ -8800,7 +8800,7 @@ for Banach values in degree $k$.
 (Definition~\ref{cmb:def:parameter-piece}) with pieces $(G_l,G'_l,w_l,w'_l,\varepsilon_l)$, so that
 $u=\sum_lw'_l\varepsilon_l(u)w_l$ for $u\in\cL(E,E)$; the maps $w'_l$ take values in the complete space $E$. Fix $\alpha$
 and $u$; the compression $\mathrm{pr}_\alpha w'_l\varepsilon_l(u)w_l\mathrm{in}_\alpha$ lies in
-$\cL(\fX_\alpha,\fX_\alpha)=K\id_{\fX_\alpha}$. For a piece of source or target type, and for the single piece of a
+$\cL(\fX_\alpha,\fX_\alpha)=K\,\id_{\fX_\alpha}$. For a piece of source or target type, and for the single piece of a
 relative splitting, $w_l$ is $\mathrm S^k$-split or $w'_l$ is $\mathrm R^k$-split, so the compression is
 $\mathrm S^k$-split or $\mathrm R^k$-split by the ideal property (Proposition~\ref{ob:prop:split-operators}(2)). If it
 were a nonzero multiple of $\id_{\fX_\alpha}$, the ideal property would make $\id_{\fX_\alpha}$ $\mathrm S^k$-split or
@@ -9316,7 +9316,7 @@ $b,y\in\{0,1\}^n$ supported in $L^c$.
 \emph{Step 1 (decomposition).} For $t\ne t'$ put $\Psi^{\mathrm{cor}}_{tt'}=\Psi_{tt'}-\Psi^<_{tt'}$. By
 \eqref{obs:eq:multiplier-lift}, $\Psi^{\mathrm{cor}}_{tt'}+\Psi^{\mathrm{cor}}_{t't}=\pi_{tt'}-\pi_{tt'}=0$, so
 $\Psi^{\mathrm{cor}}_{tt'}=\Psi^{\mathrm{cor}}_{t't}$; write $\Psi^{\mathrm{cor}}_{\{t,t'\}}$ for it. For a $2$-subset
-$\varepsilon=\{t,t'\}$ of $[n]$ with $t<t'$ put $e_\varepsilon=e_t\wedge e_{t'}$, and write
+$\varepsilon=\{v,v'\}$ of $[n]$ with $v<v'$ put $e_\varepsilon=e_v\wedge e_{v'}$, and write
 $\Psi^{\mathrm{cor}}_{\{t,t'\}}[\varepsilon,\varepsilon']$ for the entry of $\Psi^{\mathrm{cor}}_{\{t,t'\}}$ in the row of
 $e_\varepsilon$ and the column of $e_{\varepsilon'}$. Fix $L$ with $\abs L=n/2$. In the monomial $a_Lb_{L^c}x_Ly_{L^c}$
 every $a$-variable has its index in $L$ and every $b$-variable in $L^c$, so only the $\Psi_{tt'}$ with $t\in L$ and
@@ -9370,7 +9370,7 @@ have the value \eqref{ocl:eq:value}, and $[n]\setminus U$ has $(n-2m-1)(n-2m-3)\
 $U=[n]$), an odd number. The multigraph on $U$ with the edges $J_1,\dots,J_m,J'_1,\dots,J'_m$ has degree $2$ at every
 vertex, with one edge of each kind, so it is a disjoint union of $\gamma$ cycles of even length alternating between the
 kinds ($J_i=J'_j$ gives a cycle of length $2$). A transversal contains exactly one endpoint of each of these edges, so
-on each cycle it is one of the two colour classes of its proper $2$-colouring; there are $2^\gamma$ transversals, and
+on each cycle it is one of the two color classes of its proper $2$-coloring; there are $2^\gamma$ transversals, and
 $\gamma\ge1$ if $m\ge1$.
 
 \emph{Step 6 (summation).} Summing over $L$ sums the values of all configurations. Grouped by their correction data,
@@ -9571,7 +9571,7 @@ As $2\delta+2/r_1=2/\min(r_1,r_2)<1$, this fails for large even $n$.
 \section{Proofs for familywise analyticity}\label{app:families}
 
 This appendix proves the results of Section~\ref{sec:families} not proved there, in its notation. We write
-$h^{\times n}=(h,\dots,h)\in P^n$, $h_I$ for the tuple of the $h_i$ with $i\in I$, and $\Mult^0(P;Y)=Y$.
+$h^{\times n}=(h,\dots,h)\in P^n$, $h_I$ for the tuple of the $h_i$ with $i\in I$, and $\Mult^0(P;Y)=Y$; $\vartheta\in K$ is fixed with $0<\abs\vartheta<1$, as in Appendix~\ref{app:ordering}.
 
 \subsection{Power series and mixed exterior powers}\label{fmo:ssec:tools}
 
@@ -10170,7 +10170,7 @@ $A^k_{E,D;F}(u)=A^k(i_E)\circ A^k(D\psi)\circ A^k(\pi_D)$, $A^k(J\circ D\psi\cir
 A^k(J)$ and the single target $F=\hLambda^k_\pi D$ of Theorem~\ref{thm:duality}(1).
 
 \emph{Step 3 (item~(2)).} If $(P_0;P_0)$ is good, then for $f$ as in Definition~\ref{fam2:def:tangent}, $Df$ is an
-analytic $\cL(P_0)$-valued family, so $P_0$ is tangent-good; tangent goodness gives the bundle statement (sentence after
+analytic $\cL(P_0)$-valued family, so $P_0$ is tangent-good; tangent goodness gives the bundle statement (paragraph after
 Definition~\ref{fam2:def:tangent}); if the bundles are analytic, (1) with $P_1=D=E=P_0$ and $P_0\cong P_0^3$ makes
 $\Lambda^k_\pi u$ analytic for every analytic $u$ into $\cL(P_0)$.
 
@@ -10283,7 +10283,7 @@ $i'\tilde\alpha_1i=\alpha_2i=i'\alpha_1$. (2) Apply (1) to $\mathcal Y'=\mathcal
 $Y_\alpha$ is a Banach space, and $q_\alpha$ is well defined, surjective and open, with kernel
 $\{[(y',iy)]\}=\{[(y'+\alpha y,0)]\}=i_\alpha(Y')$; and $\norm{y'}\le\norm{y'+\alpha y}+C\norm\alpha\norm{iy}$ for all $y$
 shows that $i_\alpha$ is injective and bounded below. An extension $\tilde\alpha$ gives the left inverse
-$[(y',y)]\mapsto y'+\tilde\alpha y$ of $i_\alpha$, and a left inverse $\lambda$ gives the extension $y\mapsto\lambda[(0,y)]$, since $[(0,iy)]=[(\alpha y,0)]$. Now apply (2).
+$[(y',y)]\mapsto y'+\tilde\alpha y$ of $i_\alpha$, and a left inverse $\lambda$ gives the extension $y\mapsto\lambda[(0,y)]$, since $[(0,iy_1)]=[(\alpha y_1,0)]$. Now apply (2).
 \end{proof}
 
 \begin{proof}[Proof of Lemma~\ref{ob:lem:metric-surjection}]
@@ -10677,10 +10677,10 @@ $d$-linear $B'\colon\ell^1(J,K)^d\to Z$ whose diagonal lies in $W$ a lift into $
 most $d!\norm{B'}$: $W$ is complete, being closed in $Z$, each grouped coefficient has at most $d!$ terms, and the
 resulting series is absolutely summable, bounded by $d!\norm{B'}\prod_a\norm{x_a}_1$.
 
-\emph{Step 3 (factorization of $\gamma$).} Fix $x_0\in U$, write $\gamma(x_0+x)=\sum_na_n(x,\ldots,x)$, and choose
+\emph{Step 3 (factorization of $\gamma$).} Fix $x_0\in U$, write $\gamma(x_0+x)=\sum_n\gamma_n(x,\ldots,x)$, and choose
 $\lambda\in K$ with $0<\abs\lambda$ within the radius of this expansion. Set $J=\coprod_{n\ge0}I^n$ and
 \[
- T(e_{n,i_1,\ldots,i_n})=\lambda^na_n(e_{i_1},\ldots,e_{i_n}),
+ T(e_{n,i_1,\ldots,i_n})=\lambda^n\gamma_n(e_{i_1},\ldots,e_{i_n}),
  \qquad
  g(x)_{n,i_1,\ldots,i_n}=\lambda^{-n}x_{i_1}\cdots x_{i_n}.
 \]
@@ -11378,7 +11378,7 @@ In Lemma~\ref{amb:lem:composition} let $N\ge1$. For $t\in\Gamma^N(P)$,
 \end{lemma}
 
 \begin{proof}
-\emph{Step 1 (reduction to norms in~(1)).} Let $\mathbf X$ be seminormed, with quotient map $\operatorname{sq}$ onto its separated quotient. The projective seminorm of $t\in\mathbf X\otimes\mathbf X'$ equals that of $(\operatorname{sq}\otimes1)(t)$. Representations map to representations. A representation of the image lifts, with the same cost, to one of $t$ up to an element of $\ker\operatorname{sq}\otimes\mathbf X'$, whose projective seminorm is $0$. So we may assume the $\mathbf X_i$ normed and dense in $\widehat{\mathbf X}_i$.
+\emph{Step 1 (reduction to norms in~(1)).} Let $\mathbf X$ be seminormed, with quotient map $\operatorname{sq}$ onto its separated quotient. The projective seminorm of $t\in\mathbf X\otimes\mathbf X'$, for a seminormed $\mathbf X'$, equals that of $(\operatorname{sq}\otimes1)(t)$. Representations map to representations. A representation of the image lifts, with the same cost, to one of $t$ up to an element of $\ker\operatorname{sq}\otimes\mathbf X'$, whose projective seminorm is $0$. So we may assume the $\mathbf X_i$ normed and dense in $\widehat{\mathbf X}_i$.
 
 \emph{Step 2 (item~(1)).} A representation in the $\mathbf X_i$ is one in the $\widehat{\mathbf X}_i$. Conversely, let $t=\sum_qx_{q,1}\otimes\dots\otimes x_{q,r}$ with $x_{q,i}\in\widehat{\mathbf X}_i$, and let $\delta>0$. Fix a representation of $t$ in the $\mathbf X_i$, and let $\mathsf F_i\subseteq\widehat{\mathbf X}_i$ be the span of all factors in both representations. Then $t\in(\bigotimes_i\mathsf F_i)\cap(\bigotimes_i\mathbf X_i)=\bigotimes_i(\mathsf F_i\cap\mathbf X_i)$. Write $\mathsf F_i=(\mathsf F_i\cap\mathbf X_i)\oplus\mathsf F_i'$ with a basis $\upsilon_1,\dots,\upsilon_d$ of $\mathsf F_i'$. As $K$ is complete, the coordinate forms $\eta_1,\dots,\eta_d$ of this decomposition are bounded by Lemma~\ref{lem:findim}, say by $\overline c>0$. Choose $x'_l\in\mathbf X_i$ with $\norm{x'_l-\upsilon_l}\le\delta/(d\overline c)$. For $y=x+\sum_l\eta_l(y)\upsilon_l$ with $x\in\mathsf F_i\cap\mathbf X_i$ put $\mathsf Y_iy=x+\sum_l\eta_l(y)x'_l$. Then $\mathsf Y_i\colon\mathsf F_i\to\mathbf X_i$ is linear, is the identity on $\mathsf F_i\cap\mathbf X_i$, and $\norm{\mathsf Y_iy-y}\le\delta\norm y$. So $t=(\mathsf Y_1\otimes\dots\otimes\mathsf Y_r)(t)=\sum_q\mathsf Y_1x_{q,1}\otimes\dots\otimes\mathsf Y_rx_{q,r}$, of cost at most $(1+\delta)^r\sum_q\prod_i\norm{x_{q,i}}$. The clause on $\widehat\pi_{\vec n}$ is the case $\mathbf X_i=\Gamma^{n_i}_\pi(P)$.
 
@@ -11614,7 +11614,7 @@ Take $n=p\ge2$, $X=X^{\rm at}$ and $G=G^{\rm at}$. By Definition~\ref{amb:def:at
 \begin{proof}[Proof of Corollary~\ref{amb:cor:charts}]
 Let $\hat\beta_X$ be as in Step~8 of the proof of Proposition~\ref{amb:prop:general-failure}, with $n=p$. By that step, $f_X$ is AA everywhere as a map into $\widehat W^{\rm at}$, and $\hat g_X\circ f_X$ is $g_X\circ f_X$ into $\widehat Y^{\rm at}$. By Theorem~\ref{amb:thm:failure} this map is AA at no point. The permanence used below is Proposition~\ref{amb:prop:permanence}(1).
 
-\emph{Step 1 ($\Delta$ is AA).} The middle component of $\Delta$ is a projection minus $f_X$ precomposed with a projection, so it is AA. The third component is analytic, as $\hat g_X$ is a bounded bilinear diagonal precomposed with a projection and added to a projection. The component $z_1$ is linear. Pairing gives AA at every point.
+\emph{Step 1 ($\Delta$ is AA).} The middle component of $\Delta$ is a projection minus $f_X$ precomposed with a projection, so it is AA. The third component is analytic, as $\hat g_X$ is a bounded bilinear diagonal precomposed with a projection and subtracted from a projection. The component $z_1$ is linear. Pairing gives AA at every point.
 
 \emph{Step 2 (the derivative).} Let $z=(z_1,z_2,z_3)$ and $u=(u_1,u_2,u_3)$. By Steps~1, 2 and~8 of the proof of Proposition~\ref{amb:prop:general-failure}, each component of $\Delta(z+u)-\Delta(z)$ is a finite sum of terms homogeneous in the increment $u$, of a degree $d\ge1$ and of norm at most a constant times $\norm u^d$. So $\Delta$ is differentiable at $z$, its derivative is the term of degree $1$, and $D\Delta(z)=\id-\mathsf U_\Delta(z)$, where
 \[
@@ -11768,7 +11768,7 @@ Taking $T_1=\dots=T_k$ shows that $\mathsf i$ is natural. So $\mathsf i$ is an e
 \end{proof}
 
 \begin{lemma}[from scalars to forms]\label{amb:lem:scalars}
-Let $P$ be an object of $\mathcal V$, $\mathsf f$ a scalar germ on $P$ at $x_0$, $E=P\oplus K^k$ \textup{(}sum norm in case \textup{(A)}, maximum norm in case \textup{(B)}\textup{)}, $\mathrm dy_c$ the coordinate forms on the summand $K^k$, $\partial_c$ its unit vectors, and $\omega_{\mathsf f}(x,y)=\mathsf f(x)\,\mathrm dy_1\wedge\dots\wedge\mathrm dy_k$.
+Let $P$ be an object of $\mathcal V$, $\mathsf f$ a scalar germ on $P$ at $x_0$, $E=P\oplus K^k$ \textup{(}sum norm in case \textup{(A)}, maximum norm in case \textup{(B)}\textup{)}, $\mathrm dy_c$ the coordinate forms on the summand $K^k$, $\partial_c$ its unit vectors, $y_0\in K^k$, and $\omega_{\mathsf f}(x,y)=\mathsf f(x)\,\mathrm dy_1\wedge\dots\wedge\mathrm dy_k$.
 \begin{enumerate}
 \item For $\mathcal U$ with $\norm{u_0}=1$: $\omega_{\mathsf f}\,u_0$ is analytic into $\Mult^k(E;\mathcal U)$ at $(x_0,y_0)$ if and only if $\mathsf f\,u_0$ is analytic into $\mathcal U$ at $x_0$. In particular, $\omega_{\mathsf f}$ is analytic into $\Mult^k(E;K)$ at $(x_0,y_0)$ if and only if $\mathsf f$ is analytic at $x_0$.
 \item $\omega_{\mathsf f}$ is AA at $(x_0,y_0)$ as a map into $\Alt^k(E;K)$ if and only if $\mathsf f$ is AA at $x_0$. The same holds for DP.
@@ -11858,7 +11858,7 @@ $\abs{\lambda_i}=\abs\lambda$. Hence $\abs{\Kh^\times}=\abs{K^\times}$ and $\mat
 \emph{Step 4 (item (3): distances).} Let $P_1$ be a subspace of $P_0$ and $x\in P_0\setminus P_1$. By
 Lemma~\ref{lem:findim}, $P_1$ is complete, hence closed, so $\operatorname{dist}(x,P_1)>0$. Let $K$ be discretely valued.
 If nonzero vectors $v_1,\dots,v_i$ of $P_0$ have norms in distinct cosets of $\mathfrak c_K^{\Z}$ in $(0,\infty)$, the
-nonzero numbers among $\abs{\lambda_1}\norm{v_1},\dots,\abs{\lambda_i}\norm{v_i}$ are distinct. So the ultrametric
+nonzero numbers among $\abs{\lambda_1}\norm{v_1},\dots,\abs{\lambda_i}\norm{v_i}$ are distinct for all $\lambda_1,\dots,\lambda_i\in K$. So the ultrametric
 inequality gives $\norm{\sum_q\lambda_qv_q}=\max_q\abs{\lambda_q}\norm{v_q}$, the $v_q$ are independent, and $i\le m'$.
 Thus the nonzero values of the norm of $P_0$ lie in at most $m'$ cosets, and there are only finitely many values in
 $[\operatorname{dist}(x,P_1),\norm x]$. Hence $\norm{x-x'}=\operatorname{dist}(x,P_1)$ for some $x'\in P_1$.
@@ -12003,8 +12003,8 @@ complete: on the span of finitely many vectors the coefficients of a law are fix
 finitely many points, by interpolation, so a Cauchy sequence of laws converges pointwise to a law, in norm, as $W$ is
 complete. For $t\in\Gamma^n(P)$ the map $a\mapsto L_a(t)$ is continuous and linear, by Lemma~\ref{amb:lem:linearization}(1) and the uniqueness in it. So
 $\{a:\operatorname{amb}(a)\le N\}=\{a:\norm{L_a(t)}\le N\pi(t)\text{ for all }t\}$ is closed for each integer $N\ge1$. By
-hypothesis these sets cover the space, so by Baire's theorem one of them contains a ball of center $a_0$ and radius
-$\delta>0$. For $\norm a<\delta$, $\operatorname{amb}(a)\le\operatorname{amb}(a_0+a)+\operatorname{amb}(a_0)\le2N$. For $a\ne0$ choose
+hypothesis these sets cover the space, so by Baire's theorem one of them contains a ball of center $a'$ and radius
+$\delta>0$. For $\norm a<\delta$, $\operatorname{amb}(a)\le\operatorname{amb}(a'+a)+\operatorname{amb}(a')\le2N$. For $a\ne0$ choose
 $\lambda\in K^\times$ with $\abs\varpi\delta\le\abs\lambda\norm a<\delta$. Then
 $\operatorname{amb}(a)=\abs\lambda^{-1}\operatorname{amb}(\lambda a)\le(2N/(\abs\varpi\delta))\norm a$.
 
@@ -12155,7 +12155,7 @@ Cambridge Studies in Advanced Mathematics 203, Cambridge University Press, Cambr
 \bibitem{G1} S.~Gou\"ezel, \emph{In characteristic $0$, precomposition by a linear map is analytic on the space of
 alternating maps}, pull request \#43338 to Mathlib, merged 30 September 2026,\\ {\small\url{https://github.com/leanprover-community/mathlib4/pull/43338}}.
 
-\bibitem{G2} S.~Gou\"ezel, \emph{The bundle of continuous alternating maps is $C^n$}, pull request \#43234 to Mathlib,\\
+\bibitem{G2} S.~Gou\"ezel, \emph{The bundle of continuous alternating maps is $C^n$}, pull request \#43234 to Mathlib, merged 17~October~2026,\\
 {\small\url{https://github.com/leanprover-community/mathlib4/pull/43234}}.
 
 \bibitem{Gr} L.~Gruson, \emph{Th\'eorie de Fredholm $p$-adique}, Bull.\ Soc.\ Math.\ France \textbf{94} (1966), 67--95.
@@ -12166,7 +12166,7 @@ bool\'eenne sym\'etrique de $n$ variables}, C.~R.\ Acad.\ Sci.\ Paris \textbf{25
 \bibitem{In} A.~W.~Ingleton, \emph{The Hahn--Banach theorem for non-Archimedean-valued fields}, Proc.\ Cambridge Philos.\
 Soc.\ \textbf{48} (1952), 41--45.
 
-\bibitem{Ka} N.~J.~Kalton, \emph{The three space problem for locally bounded F-spaces}, Compositio Math.\ \textbf{37}
+\bibitem{Ka} N.~J.~Kalton, \emph{The three space problem for locally bounded $F$-spaces}, Compositio Math.\ \textbf{37}
 (1978), 243--276.
 
 \bibitem{KP} N.~J.~Kalton and N.~T.~Peck, \emph{Twisted sums of sequence spaces and the three space problem}, Trans.\
@@ -12175,7 +12175,7 @@ Amer.\ Math.\ Soc.\ \textbf{255} (1979), 1--30.
 \bibitem{KR} N.~J.~Kalton and J.~W.~Roberts, \emph{A rigid subspace of $L_0$}, Trans.\ Amer.\ Math.\ Soc.\ \textbf{266}
 (1981), 645--654.
 
-\bibitem{La} S.~Lang, \emph{Fundamentals of Differential Geometry}, Graduate Texts in Mathematics 191, Springer, 1999.
+\bibitem{La} S.~Lang, \emph{Fundamentals of Differential Geometry}, Graduate Texts in Mathematics 191, Springer, New York, 1999.
 
 \bibitem{docs} The mathlib Community, \emph{Mathlib documentation}, \texttt{docs\#ContDiffWithinAt},\\
 {\footnotesize\url{https://leanprover-community.github.io/mathlib4_docs/find/?pattern=ContDiffWithinAt#doc}}.
@@ -12198,7 +12198,7 @@ to Mathlib,\\ {\small\url{https://github.com/leanprover-community/mathlib4/pull/
 \bibitem{Ro} N.~Roby, \emph{Lois polynomes et lois formelles en th\'eorie des modules}, Ann.\ Sci.\ \'Ecole Norm.\
 Sup.\ (3) \textbf{80} (1963), 213--348.
 
-\bibitem{vR} A.~C.~M.~van Rooij, \emph{Non-Archimedean Functional Analysis}, Marcel Dekker, 1978.
+\bibitem{vR} A.~C.~M.~van Rooij, \emph{Non-Archimedean Functional Analysis}, Marcel Dekker, New York, 1978.
 
 \bibitem{Schi} W.~H.~Schikhof, \emph{Banach spaces over nonarchimedean valued fields}, Topology Proc.\
 \textbf{24} (1999), 547--581,\\
