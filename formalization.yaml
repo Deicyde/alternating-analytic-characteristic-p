@@ -25,7 +25,7 @@ sources:
   type: manuscript
   location: see challenge.md
   relationship: formalizes
-  note: paper/ holds the current manuscript; sources/ holds the snapshot from 2026-09-23.
+  note: paper/ holds the version of the manuscript that the formalization refers to; manuscripts/ holds the two later papers; sources/ holds the snapshot from 2026-09-23.
   author_endorsement: participated
 related_formalizations:
 - id: https://github.com/Deicyde/alternating-analytic-counterexample
