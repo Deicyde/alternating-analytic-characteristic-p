@@ -1,5 +1,16 @@
 \section{Introduction}\label{sec:intro}
 
+A differential $k$\nobreakdash-form on a manifold $M$ modeled on a normed space over a nontrivially normed field $K$
+is a section of the bundle with fibers $\Alt^k(T_xM;K)$, the bounded alternating $k$\nobreakdash-linear forms on the
+tangent spaces. If $M$ is finite-dimensional and $K$ is complete, this is $\Lambda^kT^*M$. In general $\Alt^k(T_xM;K)$
+is the dual of the projective exterior power of $T_xM$ (Proposition~\ref{prop:exterior}), not an exterior power of its
+dual, and the bundle comes from applying the contravariant functor $E\mapsto\Alt^k(E;K)$ to $TM$ fiber by fiber.
+Whether it is a $C^n$ or an analytic bundle is a question about this functor: applied to the transition maps of $TM$,
+it must take $C^n$ or analytic families of linear maps to families of the same regularity. The $C^n$ case always holds
+(Theorem~\ref{intro:thm:A}(1)), and the analytic case holds in characteristic zero (Theorem~\ref{intro:thm:B}(1)). In
+characteristic $p>0$ and degree $k\ge p$ the analytic case can fail, and whether it holds depends on the fibers and on
+the base. That dependence is the subject of this paper.
+
 A functor on normed spaces extends fiberwise to $C^n$ vector bundles, with its natural transformations, when $C^n$
 families of linear maps induce $C^n$ families (Theorem~\ref{thm:bundle-lifting}). We ask when the bifunctor
 $(E,F)\mapsto\Alt^k(E;F)$ of alternating $k$-linear maps over a nontrivially normed field $K$ carries analytic bundles

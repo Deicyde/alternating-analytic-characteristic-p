@@ -130,12 +130,12 @@ are narrower than the text.
 
 \section{Introduction}\label{sec:intro}
 
-Linear algebra supplies differential geometry with dual bundles, tensor bundles, and bundles of
-differential forms. These constructions reflect a general principle: a sufficiently regular functor
-on normed spaces extends fiberwise to vector bundles and their morphisms, and natural transformations
-extend with it. The analytic requirement concerns the action on linear maps: $C^n$ families must
-give rise to $C^n$ families of induced maps. Every $C^n$ functor on normed spaces satisfies this
-condition. Thus, for a fixed $C^n$ manifold $M$, fiberwise application defines a functor
+A differential $k$\nobreakdash-form on a manifold $M$ over a nontrivially normed field $K$ is a section of the bundle with fibers $\Alt^k(T_xM;K)$, the bounded alternating $k$\nobreakdash-linear forms on
+the tangent spaces. If $M$ is finite-dimensional and $K$ is complete, this is $\Lambda^kT^*M$. In general
+$\Alt^k(T_xM;K)$ is the dual of an exterior power of $T_xM$, not an exterior power of its dual, and the
+bundle comes from applying $E\mapsto\Alt^k(E;K)$ to $TM$ fiber by fiber. A functor on normed spaces
+extends fiberwise to vector bundles and their morphisms when $C^n$ families of linear maps induce
+$C^n$ families, so for a fixed $C^n$ manifold $M$ fiberwise application defines a functor
 \[
 \begin{gathered}
  \{C^n\text{ functors on normed spaces}\}
@@ -144,10 +144,9 @@ condition. Thus, for a fixed $C^n$ manifold $M$, fiberwise application defines a
  \mathcal F\longmapsto\mathcal F_M.
 \end{gathered}
 \]
-Its morphisms are natural transformations: $\eta\colon\mathcal F\Rightarrow\mathcal G$ gives
-$\eta_M\colon\mathcal F_M\Rightarrow\mathcal G_M$. The same construction applies to several variables
-and to contravariant variables. It is this passage, rather than the construction of fibers alone, that
-makes regularity of a linear-algebraic functor a geometric question.
+Its morphisms are natural transformations, and it applies to several variables of either variance.
+Whether the bundle of forms is analytic is thus a question about how $\Alt^k$ acts on analytic
+families of linear maps.
 
 We study the alternating-map bifunctor
 \[
